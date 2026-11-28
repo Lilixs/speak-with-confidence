@@ -34,6 +34,9 @@ li.focus { background:#fdeeda; outline:2px solid #e67e22; }
 .pbtn.rpt.on { background:#c0392b; border-color:#c0392b; color:#fff; }
 .pcount { color:#c0392b; font-weight:bold; font-size:14.5px; margin-left:6px; }
 .intro { color:#555; font-size:16px; line-height:1.55; margin:6px 0; }
+.toc a { display:block; font-size:18.5px; padding:11px 8px; color:#14467c; text-decoration:none; border-bottom:1px solid #e3eaf3; line-height:1.4; }
+.toc a:last-child { border-bottom:none; }
+section.card { scroll-margin-top: 12px; }
 .task { background:#fdf6e3; border-left:4px solid #e6a817; border-radius:6px; padding:10px 12px; font-size:16px; line-height:1.55; margin:10px 0 4px; }
 footer { text-align:center; color:#777; font-size:14px; margin: 8px 0 20px; }
 </style></head><body>
@@ -43,8 +46,26 @@ footer { text-align:center; color:#777; font-size:14px; margin: 8px 0 20px; }
 <p>Tap <b>▶</b> beside any phrase or line to hear only that one.<br>Tap <b>🔁 One · 单句</b> and that one line repeats — focus on one sentence at a time.<br>点某一句旁边的 <b>🔁 单句</b>，这一句就会反复播放，一次只专心练一句。</p>
 <p>Too fast? Each lesson has a <b>🐢 Speed 速度</b> slider at the top — it slows down (or speeds up) everything in that lesson: phrases, conversation, and practice.<br>觉得太快？每课顶部都有一个 <b>🐢 语速</b> 滑杆——本课的短语、对话和练习都会跟着变慢（或变快）。</p>
 </header>
+<section class="card toc">
+  <h2>Contents · 目录</h2>
+  <p class="intro">Tap a lesson to jump straight to it.<br>点一课，直接跳到那一课。</p>
+  <a href="#lesson-1">Lesson 1 — First Impression Hacks</a>
+  <a href="#lesson-2">Lesson 2 — Build Trust with Your Voice</a>
+  <a href="#lesson-3">Lesson 3 — Confidence Wins</a>
+  <a href="#lesson-4">Lesson 4 — Speak Up in Any Room</a>
+  <a href="#lesson-5">Lesson 5 — Storytelling Secrets</a>
+  <a href="#lesson-6">Lesson 6 — Body Language</a>
+  <a href="#lesson-7">Lesson 7 — Read People Like a Pro</a>
+  <a href="#lesson-8">Lesson 8 — Give Tough Feedback Fast</a>
+  <a href="#lesson-9">Lesson 9 — Handle Difficult People Smartly</a>
+  <a href="#lesson-10">Lesson 10 — Say “No” and Be Likable</a>
+  <a href="#lesson-11">Lesson 11 — Interrupt Smoothly</a>
+  <a href="#lesson-12">Lesson 12 — Defuse Any Conflict</a>
+  <a href="#lesson-13">Lesson 13 — Listen Like a Leader</a>
+  <a href="#lesson-14">Lesson 14 — Small Talk Magic</a>
+</section>
 
-<section class="card">
+<section class="card" id="lesson-1">
   <h2>Lesson 1 — First Impression Hacks</h2>
   <div class="speedrow lessonspeed"><label>🐢 Speed 速度 <span id="lsv-1">1.00×</span></label><input type="range" min="0.5" max="1.5" step="0.05" value="1" oninput="lessonSpeed(1, this)"></div>
   <p class="intro">One speed for this whole lesson: the phrases, the conversation, and your practice all follow this slider.<br>本课一个语速：短语、对话和跟读练习，都跟着这个滑杆走。</p>
@@ -70,7 +91,7 @@ footer { text-align:center; color:#777; font-size:14px; margin: 8px 0 20px; }
   <p class="task">Today’s task: Introduce yourself to one new person — a neighbour, a shop worker, or someone at a community event. Use your name and one small fact about yourself.</p>
 </section>
 
-<section class="card">
+<section class="card" id="lesson-2">
   <h2>Lesson 2 — Build Trust with Your Voice</h2>
   <div class="speedrow lessonspeed"><label>🐢 Speed 速度 <span id="lsv-2">1.00×</span></label><input type="range" min="0.5" max="1.5" step="0.05" value="1" oninput="lessonSpeed(2, this)"></div>
   <p class="intro">One speed for this whole lesson: the phrases, the conversation, and your practice all follow this slider.<br>本课一个语速：短语、对话和跟读练习，都跟着这个滑杆走。</p>
@@ -96,7 +117,7 @@ footer { text-align:center; color:#777; font-size:14px; margin: 8px 0 20px; }
   <p class="task">Today’s task: Record yourself on your phone reading these three lines. Listen to the recording. Is your voice steady? Do the ends of your sentences stay strong? Try again until you like the sound.</p>
 </section>
 
-<section class="card">
+<section class="card" id="lesson-3">
   <h2>Lesson 3 — Confidence Wins</h2>
   <div class="speedrow lessonspeed"><label>🐢 Speed 速度 <span id="lsv-3">1.00×</span></label><input type="range" min="0.5" max="1.5" step="0.05" value="1" oninput="lessonSpeed(3, this)"></div>
   <p class="intro">One speed for this whole lesson: the phrases, the conversation, and your practice all follow this slider.<br>本课一个语速：短语、对话和跟读练习，都跟着这个滑杆走。</p>
@@ -122,7 +143,7 @@ footer { text-align:center; color:#777; font-size:14px; margin: 8px 0 20px; }
   <p class="task">Today’s task: Volunteer for one small speaking moment — ask a question in a group, read something aloud, or answer the phone in English. Notice: you survived, and it felt good.</p>
 </section>
 
-<section class="card">
+<section class="card" id="lesson-4">
   <h2>Lesson 4 — Speak Up in Any Room</h2>
   <div class="speedrow lessonspeed"><label>🐢 Speed 速度 <span id="lsv-4">1.00×</span></label><input type="range" min="0.5" max="1.5" step="0.05" value="1" oninput="lessonSpeed(4, this)"></div>
   <p class="intro">One speed for this whole lesson: the phrases, the conversation, and your practice all follow this slider.<br>本课一个语速：短语、对话和跟读练习，都跟着这个滑杆走。</p>
@@ -148,7 +169,7 @@ footer { text-align:center; color:#777; font-size:14px; margin: 8px 0 20px; }
   <p class="task">Today’s task: At your next group moment — a meeting, a class, or a family dinner — say one small thing in the first five minutes. Agree, ask, or add one fact.</p>
 </section>
 
-<section class="card">
+<section class="card" id="lesson-5">
   <h2>Lesson 5 — Storytelling Secrets</h2>
   <div class="speedrow lessonspeed"><label>🐢 Speed 速度 <span id="lsv-5">1.00×</span></label><input type="range" min="0.5" max="1.5" step="0.05" value="1" oninput="lessonSpeed(5, this)"></div>
   <p class="intro">One speed for this whole lesson: the phrases, the conversation, and your practice all follow this slider.<br>本课一个语速：短语、对话和跟读练习，都跟着这个滑杆走。</p>
@@ -174,7 +195,7 @@ footer { text-align:center; color:#777; font-size:14px; margin: 8px 0 20px; }
   <p class="task">Today’s task: Tell one person a tiny story from your own life — five sentences only. Beginning, surprise, end. Use “suddenly” and “in the end.”</p>
 </section>
 
-<section class="card">
+<section class="card" id="lesson-6">
   <h2>Lesson 6 — Body Language</h2>
   <div class="speedrow lessonspeed"><label>🐢 Speed 速度 <span id="lsv-6">1.00×</span></label><input type="range" min="0.5" max="1.5" step="0.05" value="1" oninput="lessonSpeed(6, this)"></div>
   <p class="intro">One speed for this whole lesson: the phrases, the conversation, and your practice all follow this slider.<br>本课一个语速：短语、对话和跟读练习，都跟着这个滑杆走。</p>
@@ -200,7 +221,7 @@ footer { text-align:center; color:#777; font-size:14px; margin: 8px 0 20px; }
   <p class="task">Today’s task: In one conversation today, use all three habits — eye contact, open hands, and slow nodding while you listen. Notice how the other person responds.</p>
 </section>
 
-<section class="card">
+<section class="card" id="lesson-7">
   <h2>Lesson 7 — Read People Like a Pro</h2>
   <div class="speedrow lessonspeed"><label>🐢 Speed 速度 <span id="lsv-7">1.00×</span></label><input type="range" min="0.5" max="1.5" step="0.05" value="1" oninput="lessonSpeed(7, this)"></div>
   <p class="intro">One speed for this whole lesson: the phrases, the conversation, and your practice all follow this slider.<br>本课一个语速：短语、对话和跟读练习，都跟着这个滑杆走。</p>
@@ -226,7 +247,7 @@ footer { text-align:center; color:#777; font-size:14px; margin: 8px 0 20px; }
   <p class="task">Today’s task: Watch people in a café or on the streetcar for five minutes. Who looks happy? Who looks tired or in a hurry? You are practising reading people — no speaking needed.</p>
 </section>
 
-<section class="card">
+<section class="card" id="lesson-8">
   <h2>Lesson 8 — Give Tough Feedback Fast</h2>
   <div class="speedrow lessonspeed"><label>🐢 Speed 速度 <span id="lsv-8">1.00×</span></label><input type="range" min="0.5" max="1.5" step="0.05" value="1" oninput="lessonSpeed(8, this)"></div>
   <p class="intro">One speed for this whole lesson: the phrases, the conversation, and your practice all follow this slider.<br>本课一个语速：短语、对话和跟读练习，都跟着这个滑杆走。</p>
@@ -252,7 +273,7 @@ footer { text-align:center; color:#777; font-size:14px; margin: 8px 0 20px; }
   <p class="task">Today’s task: Practise the shape — fact, feeling, request — on a tiny, safe problem. For example, tell a family member, kindly: “I noticed the door was open. The cat can get out. Could you please close it?”</p>
 </section>
 
-<section class="card">
+<section class="card" id="lesson-9">
   <h2>Lesson 9 — Handle Difficult People Smartly</h2>
   <div class="speedrow lessonspeed"><label>🐢 Speed 速度 <span id="lsv-9">1.00×</span></label><input type="range" min="0.5" max="1.5" step="0.05" value="1" oninput="lessonSpeed(9, this)"></div>
   <p class="intro">One speed for this whole lesson: the phrases, the conversation, and your practice all follow this slider.<br>本课一个语速：短语、对话和跟读练习，都跟着这个滑杆走。</p>
@@ -278,7 +299,7 @@ footer { text-align:center; color:#777; font-size:14px; margin: 8px 0 20px; }
   <p class="task">Today’s task: Think of one difficult conversation from your past. Practise saying these three lines aloud as if that person were in front of you. Next time, you will be ready.</p>
 </section>
 
-<section class="card">
+<section class="card" id="lesson-10">
   <h2>Lesson 10 — Say “No” and Be Likable</h2>
   <div class="speedrow lessonspeed"><label>🐢 Speed 速度 <span id="lsv-10">1.00×</span></label><input type="range" min="0.5" max="1.5" step="0.05" value="1" oninput="lessonSpeed(10, this)"></div>
   <p class="intro">One speed for this whole lesson: the phrases, the conversation, and your practice all follow this slider.<br>本课一个语速：短语、对话和跟读练习，都跟着这个滑杆走。</p>
@@ -304,7 +325,7 @@ footer { text-align:center; color:#777; font-size:14px; margin: 8px 0 20px; }
   <p class="task">Today’s task: Practise one real “no.” The next time someone asks for something you cannot do, use the shape: thank you — clear no — small offer if you want. Notice how free you feel after.</p>
 </section>
 
-<section class="card">
+<section class="card" id="lesson-11">
   <h2>Lesson 11 — Interrupt Smoothly</h2>
   <div class="speedrow lessonspeed"><label>🐢 Speed 速度 <span id="lsv-11">1.00×</span></label><input type="range" min="0.5" max="1.5" step="0.05" value="1" oninput="lessonSpeed(11, this)"></div>
   <p class="intro">One speed for this whole lesson: the phrases, the conversation, and your practice all follow this slider.<br>本课一个语速：短语、对话和跟读练习，都跟着这个滑杆走。</p>
@@ -330,7 +351,7 @@ footer { text-align:center; color:#777; font-size:14px; margin: 8px 0 20px; }
   <p class="task">Today’s task: Use one smooth interruption in a real conversation — ask a question with “Sorry to interrupt, but…” Notice: nobody is offended. It is normal.</p>
 </section>
 
-<section class="card">
+<section class="card" id="lesson-12">
   <h2>Lesson 12 — Defuse Any Conflict</h2>
   <div class="speedrow lessonspeed"><label>🐢 Speed 速度 <span id="lsv-12">1.00×</span></label><input type="range" min="0.5" max="1.5" step="0.05" value="1" oninput="lessonSpeed(12, this)"></div>
   <p class="intro">One speed for this whole lesson: the phrases, the conversation, and your practice all follow this slider.<br>本课一个语速：短语、对话和跟读练习，都跟着这个滑杆走。</p>
@@ -356,7 +377,7 @@ footer { text-align:center; color:#777; font-size:14px; margin: 8px 0 20px; }
   <p class="task">Today’s task: Think of one small disagreement in your life. Practise all three lines aloud, in order. You are building a bridge before you need it.</p>
 </section>
 
-<section class="card">
+<section class="card" id="lesson-13">
   <h2>Lesson 13 — Listen Like a Leader</h2>
   <div class="speedrow lessonspeed"><label>🐢 Speed 速度 <span id="lsv-13">1.00×</span></label><input type="range" min="0.5" max="1.5" step="0.05" value="1" oninput="lessonSpeed(13, this)"></div>
   <p class="intro">One speed for this whole lesson: the phrases, the conversation, and your practice all follow this slider.<br>本课一个语速：短语、对话和跟读练习，都跟着这个滑杆走。</p>
@@ -382,7 +403,7 @@ footer { text-align:center; color:#777; font-size:14px; margin: 8px 0 20px; }
   <p class="task">Today’s task: In one conversation, only listen for two full minutes. Use “Mm-hm,” repeat one feeling, and ask one question. Do not tell your own story. Notice how the other person opens up.</p>
 </section>
 
-<section class="card">
+<section class="card" id="lesson-14">
   <h2>Lesson 14 — Small Talk Magic</h2>
   <div class="speedrow lessonspeed"><label>🐢 Speed 速度 <span id="lsv-14">1.00×</span></label><input type="range" min="0.5" max="1.5" step="0.05" value="1" oninput="lessonSpeed(14, this)"></div>
   <p class="intro">One speed for this whole lesson: the phrases, the conversation, and your practice all follow this slider.<br>本课一个语速：短语、对话和跟读练习，都跟着这个滑杆走。</p>
