@@ -1,0 +1,493 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Video Vocabulary — Making Videos in English</title><style>*{box-sizing:border-box}body{font-family:-apple-system,"Noto Sans CJK SC",sans-serif;background:#f4f7fb;color:#1a1a1a;margin:0;padding:14px;line-height:1.5}
+main{max-width:860px;margin:0 auto}
+.bar{position:sticky;top:0;z-index:5;background:#fff;border:2px solid #14467c;border-radius:14px;padding:12px 14px;margin:0 auto 16px;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+.bar label{font-weight:bold;color:#14467c;margin-right:14px;white-space:nowrap}
+.bar input[type=range]{width:150px;vertical-align:middle;accent-color:#14467c}
+.bar select,.bar button{font-size:16px;padding:8px 10px;border-radius:9px}
+.bar button{background:#666;color:#fff;border:0}
+.note{color:#444;margin:8px 0 0}
+.heading{color:#14467c;margin:24px 0 8px;font-size:23px;border-bottom:2px solid #d9e2f0;padding-bottom:5px}
+.block{background:#fff;border-radius:12px;box-shadow:0 1px 6px rgba(0,0,0,.07);padding:10px 12px;margin:9px 0}
+.line{display:flex;gap:10px;align-items:flex-start;padding:6px 4px;border-radius:8px;font-size:17px}
+.line.zh{color:#444}
+.line.focus{background:#fdeeda;outline:2px solid #e67e22}
+.play{flex:0 0 auto;font-size:15px;font-weight:bold;padding:8px 11px;border-radius:9px;border:2px solid #14467c;background:#fff;color:#14467c;cursor:pointer}
+.play.playing{background:#c0392b;border-color:#c0392b;color:#fff}
+.heading-line{font-size:inherit}</style></head>
+<body><main>
+<div class="bar">
+<label>Speed 速度 <input id="speed" type="range" min="0.5" max="1.5" step="0.1" value="0.8"> <span id="sv">0.8×</span></label>
+<label>Repeat 重复 <select id="rep"><option>1</option><option>2</option><option>3</option><option>5</option></select></label>
+<button onclick="stopAll()">Stop 停</button>
+<p class="note">One sentence, one Play button. You set Speed and Repeat first, then you tap Play. 一句话一个播放按钮。</p>
+</div>
+<div class="line heading-line" id="line-0"><button class="play" onclick="playLine(0,this)">▶ Play</button><span><strong>Video Vocabulary — Making Videos in English</strong></span></div>
+<div class="line heading-line" id="line-1"><button class="play" onclick="playLine(1,this)">▶ Play</button><span><strong>做视频英语词汇</strong></span></div>
+<div class="line" id="line-2"><button class="play" onclick="playLine(2,this)">▶ Play</button><span>One word, one example. You tap Play, you listen, you repeat.</span></div>
+<div class="line" id="line-3"><button class="play" onclick="playLine(3,this)">▶ Play</button><span>一个词，一个例句。你点播放，你听，你跟读。</span></div>
+<h2 class="heading"><div class="line heading-line" id="line-4"><button class="play" onclick="playLine(4,this)">▶ Play</button><span><strong>1. Words Ted asked 你问过的词</strong></span></div></h2>
+<div class="block">
+<div class="line" id="line-5"><button class="play" onclick="playLine(5,this)">▶ Play</button><span><strong>distill</strong></span></div>
+<div class="line zh" id="line-6"><button class="play" onclick="playLine(6,this)">▶ Play</button><span>蒸馏；提炼要点</span></div>
+<div class="line" id="line-7"><button class="play" onclick="playLine(7,this)">▶ Play</button><span>Can you distill this creator&#x27;s method?</span></div>
+<div class="line zh" id="line-8"><button class="play" onclick="playLine(8,this)">▶ Play</button><span>你能蒸馏一下这个创作者的方法吗？</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-9"><button class="play" onclick="playLine(9,this)">▶ Play</button><span><strong>clip</strong></span></div>
+<div class="line zh" id="line-10"><button class="play" onclick="playLine(10,this)">▶ Play</button><span>切片；短片段</span></div>
+<div class="line" id="line-11"><button class="play" onclick="playLine(11,this)">▶ Play</button><span>This clip shows the giant Santa.</span></div>
+<div class="line zh" id="line-12"><button class="play" onclick="playLine(12,this)">▶ Play</button><span>这个切片拍到了巨型圣诞老人。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-13"><button class="play" onclick="playLine(13,this)">▶ Play</button><span><strong>clipping</strong></span></div>
+<div class="line zh" id="line-14"><button class="play" onclick="playLine(14,this)">▶ Play</button><span>切片（制作短片段）</span></div>
+<div class="line" id="line-15"><button class="play" onclick="playLine(15,this)">▶ Play</button><span>Clipping means cutting a short part from a long video.</span></div>
+<div class="line zh" id="line-16"><button class="play" onclick="playLine(16,this)">▶ Play</button><span>切片就是从长视频里剪出一小段。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-17"><button class="play" onclick="playLine(17,this)">▶ Play</button><span><strong>metadata</strong></span></div>
+<div class="line zh" id="line-18"><button class="play" onclick="playLine(18,this)">▶ Play</button><span>元数据（标题、说明等数据）</span></div>
+<div class="line" id="line-19"><button class="play" onclick="playLine(19,this)">▶ Play</button><span>The title and description are metadata.</span></div>
+<div class="line zh" id="line-20"><button class="play" onclick="playLine(20,this)">▶ Play</button><span>标题和说明就是元数据。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-21"><button class="play" onclick="playLine(21,this)">▶ Play</button><span><strong>watermark</strong></span></div>
+<div class="line zh" id="line-22"><button class="play" onclick="playLine(22,this)">▶ Play</button><span>水印</span></div>
+<div class="line" id="line-23"><button class="play" onclick="playLine(23,this)">▶ Play</button><span>This science video has no watermark.</span></div>
+<div class="line zh" id="line-24"><button class="play" onclick="playLine(24,this)">▶ Play</button><span>这个科普视频没有水印。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-25"><button class="play" onclick="playLine(25,this)">▶ Play</button><span><strong>thumbnail</strong></span></div>
+<div class="line zh" id="line-26"><button class="play" onclick="playLine(26,this)">▶ Play</button><span>缩略图；封面图</span></div>
+<div class="line" id="line-27"><button class="play" onclick="playLine(27,this)">▶ Play</button><span>The thumbnail must be clear and honest.</span></div>
+<div class="line zh" id="line-28"><button class="play" onclick="playLine(28,this)">▶ Play</button><span>缩略图必须清楚、诚实。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-29"><button class="play" onclick="playLine(29,this)">▶ Play</button><span><strong>title</strong></span></div>
+<div class="line zh" id="line-30"><button class="play" onclick="playLine(30,this)">▶ Play</button><span>标题</span></div>
+<div class="line" id="line-31"><button class="play" onclick="playLine(31,this)">▶ Play</button><span>A good title tells the true story.</span></div>
+<div class="line zh" id="line-32"><button class="play" onclick="playLine(32,this)">▶ Play</button><span>好标题说的是真实故事。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-33"><button class="play" onclick="playLine(33,this)">▶ Play</button><span><strong>hook</strong></span></div>
+<div class="line zh" id="line-34"><button class="play" onclick="playLine(34,this)">▶ Play</button><span>开头钩子（吸引人看下去）</span></div>
+<div class="line" id="line-35"><button class="play" onclick="playLine(35,this)">▶ Play</button><span>The first two seconds are the hook.</span></div>
+<div class="line zh" id="line-36"><button class="play" onclick="playLine(36,this)">▶ Play</button><span>前两秒就是钩子。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-37"><button class="play" onclick="playLine(37,this)">▶ Play</button><span><strong>caption</strong></span></div>
+<div class="line zh" id="line-38"><button class="play" onclick="playLine(38,this)">▶ Play</button><span>字幕；说明文字</span></div>
+<div class="line" id="line-39"><button class="play" onclick="playLine(39,this)">▶ Play</button><span>The caption is in English.</span></div>
+<div class="line zh" id="line-40"><button class="play" onclick="playLine(40,this)">▶ Play</button><span>字幕是英文的。</span></div>
+</div>
+<h2 class="heading"><div class="line heading-line" id="line-41"><button class="play" onclick="playLine(41,this)">▶ Play</button><span><strong>2. Filming 拍摄</strong></span></div></h2>
+<div class="block">
+<div class="line" id="line-42"><button class="play" onclick="playLine(42,this)">▶ Play</button><span><strong>footage</strong></span></div>
+<div class="line zh" id="line-43"><button class="play" onclick="playLine(43,this)">▶ Play</button><span>拍摄素材</span></div>
+<div class="line" id="line-44"><button class="play" onclick="playLine(44,this)">▶ Play</button><span>Ted filmed this footage in Toronto.</span></div>
+<div class="line zh" id="line-45"><button class="play" onclick="playLine(45,this)">▶ Play</button><span>Ted 在多伦多拍了这段素材。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-46"><button class="play" onclick="playLine(46,this)">▶ Play</button><span><strong>scene</strong></span></div>
+<div class="line zh" id="line-47"><button class="play" onclick="playLine(47,this)">▶ Play</button><span>场景</span></div>
+<div class="line" id="line-48"><button class="play" onclick="playLine(48,this)">▶ Play</button><span>This scene shows falling snow.</span></div>
+<div class="line zh" id="line-49"><button class="play" onclick="playLine(49,this)">▶ Play</button><span>这个场景有雪在下。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-50"><button class="play" onclick="playLine(50,this)">▶ Play</button><span><strong>frame</strong></span></div>
+<div class="line zh" id="line-51"><button class="play" onclick="playLine(51,this)">▶ Play</button><span>画面；一帧</span></div>
+<div class="line" id="line-52"><button class="play" onclick="playLine(52,this)">▶ Play</button><span>The Santa fills the whole frame.</span></div>
+<div class="line zh" id="line-53"><button class="play" onclick="playLine(53,this)">▶ Play</button><span>圣诞老人占满整个画面。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-54"><button class="play" onclick="playLine(54,this)">▶ Play</button><span><strong>close-up</strong></span></div>
+<div class="line zh" id="line-55"><button class="play" onclick="playLine(55,this)">▶ Play</button><span>特写镜头</span></div>
+<div class="line" id="line-56"><button class="play" onclick="playLine(56,this)">▶ Play</button><span>A close-up shows the Santa&#x27;s face.</span></div>
+<div class="line zh" id="line-57"><button class="play" onclick="playLine(57,this)">▶ Play</button><span>特写拍到了圣诞老人的脸。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-58"><button class="play" onclick="playLine(58,this)">▶ Play</button><span><strong>wide shot</strong></span></div>
+<div class="line zh" id="line-59"><button class="play" onclick="playLine(59,this)">▶ Play</button><span>全景镜头</span></div>
+<div class="line" id="line-60"><button class="play" onclick="playLine(60,this)">▶ Play</button><span>A wide shot shows the whole street.</span></div>
+<div class="line zh" id="line-61"><button class="play" onclick="playLine(61,this)">▶ Play</button><span>全景拍到了整条街。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-62"><button class="play" onclick="playLine(62,this)">▶ Play</button><span><strong>vertical</strong></span></div>
+<div class="line zh" id="line-63"><button class="play" onclick="playLine(63,this)">▶ Play</button><span>竖屏的</span></div>
+<div class="line" id="line-64"><button class="play" onclick="playLine(64,this)">▶ Play</button><span>Shorts are vertical videos.</span></div>
+<div class="line zh" id="line-65"><button class="play" onclick="playLine(65,this)">▶ Play</button><span>Shorts 是竖屏视频。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-66"><button class="play" onclick="playLine(66,this)">▶ Play</button><span><strong>horizontal</strong></span></div>
+<div class="line zh" id="line-67"><button class="play" onclick="playLine(67,this)">▶ Play</button><span>横屏的</span></div>
+<div class="line" id="line-68"><button class="play" onclick="playLine(68,this)">▶ Play</button><span>Long videos are horizontal.</span></div>
+<div class="line zh" id="line-69"><button class="play" onclick="playLine(69,this)">▶ Play</button><span>长视频是横屏的。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-70"><button class="play" onclick="playLine(70,this)">▶ Play</button><span><strong>resolution</strong></span></div>
+<div class="line zh" id="line-71"><button class="play" onclick="playLine(71,this)">▶ Play</button><span>分辨率</span></div>
+<div class="line" id="line-72"><button class="play" onclick="playLine(72,this)">▶ Play</button><span>This video is high resolution.</span></div>
+<div class="line zh" id="line-73"><button class="play" onclick="playLine(73,this)">▶ Play</button><span>这个视频分辨率很高。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-74"><button class="play" onclick="playLine(74,this)">▶ Play</button><span><strong>B-roll</strong></span></div>
+<div class="line zh" id="line-75"><button class="play" onclick="playLine(75,this)">▶ Play</button><span>补充画面</span></div>
+<div class="line" id="line-76"><button class="play" onclick="playLine(76,this)">▶ Play</button><span>We use street scenes as B-roll.</span></div>
+<div class="line zh" id="line-77"><button class="play" onclick="playLine(77,this)">▶ Play</button><span>我们用街道画面做补充画面。</span></div>
+</div>
+<h2 class="heading"><div class="line heading-line" id="line-78"><button class="play" onclick="playLine(78,this)">▶ Play</button><span><strong>3. Editing 剪辑</strong></span></div></h2>
+<div class="block">
+<div class="line" id="line-79"><button class="play" onclick="playLine(79,this)">▶ Play</button><span><strong>edit</strong></span></div>
+<div class="line zh" id="line-80"><button class="play" onclick="playLine(80,this)">▶ Play</button><span>剪辑；编辑</span></div>
+<div class="line" id="line-81"><button class="play" onclick="playLine(81,this)">▶ Play</button><span>I edit the video before uploading.</span></div>
+<div class="line zh" id="line-82"><button class="play" onclick="playLine(82,this)">▶ Play</button><span>上传前我先剪辑视频。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-83"><button class="play" onclick="playLine(83,this)">▶ Play</button><span><strong>trim</strong></span></div>
+<div class="line zh" id="line-84"><button class="play" onclick="playLine(84,this)">▶ Play</button><span>修剪；剪短</span></div>
+<div class="line" id="line-85"><button class="play" onclick="playLine(85,this)">▶ Play</button><span>Trim the shaky part at the end.</span></div>
+<div class="line zh" id="line-86"><button class="play" onclick="playLine(86,this)">▶ Play</button><span>把结尾抖动的部分剪掉。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-87"><button class="play" onclick="playLine(87,this)">▶ Play</button><span><strong>crop</strong></span></div>
+<div class="line zh" id="line-88"><button class="play" onclick="playLine(88,this)">▶ Play</button><span>裁剪画面</span></div>
+<div class="line" id="line-89"><button class="play" onclick="playLine(89,this)">▶ Play</button><span>Crop the picture to vertical.</span></div>
+<div class="line zh" id="line-90"><button class="play" onclick="playLine(90,this)">▶ Play</button><span>把画面裁成竖屏。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-91"><button class="play" onclick="playLine(91,this)">▶ Play</button><span><strong>overlay</strong></span></div>
+<div class="line zh" id="line-92"><button class="play" onclick="playLine(92,this)">▶ Play</button><span>叠加文字或图片</span></div>
+<div class="line" id="line-93"><button class="play" onclick="playLine(93,this)">▶ Play</button><span>The question is an overlay on the video.</span></div>
+<div class="line zh" id="line-94"><button class="play" onclick="playLine(94,this)">▶ Play</button><span>问题是叠加在视频上的文字。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-95"><button class="play" onclick="playLine(95,this)">▶ Play</button><span><strong>transition</strong></span></div>
+<div class="line zh" id="line-96"><button class="play" onclick="playLine(96,this)">▶ Play</button><span>转场</span></div>
+<div class="line" id="line-97"><button class="play" onclick="playLine(97,this)">▶ Play</button><span>Use a simple transition between scenes.</span></div>
+<div class="line zh" id="line-98"><button class="play" onclick="playLine(98,this)">▶ Play</button><span>场景之间用简单的转场。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-99"><button class="play" onclick="playLine(99,this)">▶ Play</button><span><strong>subtitle</strong></span></div>
+<div class="line zh" id="line-100"><button class="play" onclick="playLine(100,this)">▶ Play</button><span>字幕</span></div>
+<div class="line" id="line-101"><button class="play" onclick="playLine(101,this)">▶ Play</button><span>Burned-in subtitles help people follow.</span></div>
+<div class="line zh" id="line-102"><button class="play" onclick="playLine(102,this)">▶ Play</button><span>烧录字幕帮助大家跟上内容。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-103"><button class="play" onclick="playLine(103,this)">▶ Play</button><span><strong>narration</strong></span></div>
+<div class="line zh" id="line-104"><button class="play" onclick="playLine(104,this)">▶ Play</button><span>旁白；解说</span></div>
+<div class="line" id="line-105"><button class="play" onclick="playLine(105,this)">▶ Play</button><span>The narration explains the story.</span></div>
+<div class="line zh" id="line-106"><button class="play" onclick="playLine(106,this)">▶ Play</button><span>旁白讲解这个故事。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-107"><button class="play" onclick="playLine(107,this)">▶ Play</button><span><strong>voiceover</strong></span></div>
+<div class="line zh" id="line-108"><button class="play" onclick="playLine(108,this)">▶ Play</button><span>画外音</span></div>
+<div class="line" id="line-109"><button class="play" onclick="playLine(109,this)">▶ Play</button><span>The voiceover is in English.</span></div>
+<div class="line zh" id="line-110"><button class="play" onclick="playLine(110,this)">▶ Play</button><span>画外音是英文的。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-111"><button class="play" onclick="playLine(111,this)">▶ Play</button><span><strong>background music</strong></span></div>
+<div class="line zh" id="line-112"><button class="play" onclick="playLine(112,this)">▶ Play</button><span>背景音乐</span></div>
+<div class="line" id="line-113"><button class="play" onclick="playLine(113,this)">▶ Play</button><span>The background music is very low.</span></div>
+<div class="line zh" id="line-114"><button class="play" onclick="playLine(114,this)">▶ Play</button><span>背景音乐声音很低。</span></div>
+</div>
+<h2 class="heading"><div class="line heading-line" id="line-115"><button class="play" onclick="playLine(115,this)">▶ Play</button><span><strong>4. Sound and finishing 声音与完成</strong></span></div></h2>
+<div class="block">
+<div class="line" id="line-116"><button class="play" onclick="playLine(116,this)">▶ Play</button><span><strong>mute</strong></span></div>
+<div class="line zh" id="line-117"><button class="play" onclick="playLine(117,this)">▶ Play</button><span>静音</span></div>
+<div class="line" id="line-118"><button class="play" onclick="playLine(118,this)">▶ Play</button><span>Mute the music with copyright risk.</span></div>
+<div class="line zh" id="line-119"><button class="play" onclick="playLine(119,this)">▶ Play</button><span>把有版权风险的音乐静音。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-120"><button class="play" onclick="playLine(120,this)">▶ Play</button><span><strong>volume</strong></span></div>
+<div class="line zh" id="line-121"><button class="play" onclick="playLine(121,this)">▶ Play</button><span>音量</span></div>
+<div class="line" id="line-122"><button class="play" onclick="playLine(122,this)">▶ Play</button><span>Keep the natural sound at low volume.</span></div>
+<div class="line zh" id="line-123"><button class="play" onclick="playLine(123,this)">▶ Play</button><span>自然声音保持低音量。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-124"><button class="play" onclick="playLine(124,this)">▶ Play</button><span><strong>script</strong></span></div>
+<div class="line zh" id="line-125"><button class="play" onclick="playLine(125,this)">▶ Play</button><span>脚本；稿子</span></div>
+<div class="line" id="line-126"><button class="play" onclick="playLine(126,this)">▶ Play</button><span>The script is original.</span></div>
+<div class="line zh" id="line-127"><button class="play" onclick="playLine(127,this)">▶ Play</button><span>脚本是原创的。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-128"><button class="play" onclick="playLine(128,this)">▶ Play</button><span><strong>storyboard</strong></span></div>
+<div class="line zh" id="line-129"><button class="play" onclick="playLine(129,this)">▶ Play</button><span>分镜脚本</span></div>
+<div class="line" id="line-130"><button class="play" onclick="playLine(130,this)">▶ Play</button><span>The storyboard plans each scene.</span></div>
+<div class="line zh" id="line-131"><button class="play" onclick="playLine(131,this)">▶ Play</button><span>分镜脚本计划每个场景。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-132"><button class="play" onclick="playLine(132,this)">▶ Play</button><span><strong>draft</strong></span></div>
+<div class="line zh" id="line-133"><button class="play" onclick="playLine(133,this)">▶ Play</button><span>草稿</span></div>
+<div class="line" id="line-134"><button class="play" onclick="playLine(134,this)">▶ Play</button><span>This is only a draft.</span></div>
+<div class="line zh" id="line-135"><button class="play" onclick="playLine(135,this)">▶ Play</button><span>这只是草稿。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-136"><button class="play" onclick="playLine(136,this)">▶ Play</button><span><strong>review</strong></span></div>
+<div class="line zh" id="line-137"><button class="play" onclick="playLine(137,this)">▶ Play</button><span>检查；审核</span></div>
+<div class="line" id="line-138"><button class="play" onclick="playLine(138,this)">▶ Play</button><span>Review the video before publishing.</span></div>
+<div class="line zh" id="line-139"><button class="play" onclick="playLine(139,this)">▶ Play</button><span>发布前检查视频。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-140"><button class="play" onclick="playLine(140,this)">▶ Play</button><span><strong>render</strong></span></div>
+<div class="line zh" id="line-141"><button class="play" onclick="playLine(141,this)">▶ Play</button><span>渲染（生成视频文件）</span></div>
+<div class="line" id="line-142"><button class="play" onclick="playLine(142,this)">▶ Play</button><span>Render the final video now.</span></div>
+<div class="line zh" id="line-143"><button class="play" onclick="playLine(143,this)">▶ Play</button><span>现在渲染最终视频。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-144"><button class="play" onclick="playLine(144,this)">▶ Play</button><span><strong>export</strong></span></div>
+<div class="line zh" id="line-145"><button class="play" onclick="playLine(145,this)">▶ Play</button><span>导出</span></div>
+<div class="line" id="line-146"><button class="play" onclick="playLine(146,this)">▶ Play</button><span>Export a fresh copy for TikTok.</span></div>
+<div class="line zh" id="line-147"><button class="play" onclick="playLine(147,this)">▶ Play</button><span>为 TikTok 导出一个新副本。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-148"><button class="play" onclick="playLine(148,this)">▶ Play</button><span><strong>fact-check</strong></span></div>
+<div class="line zh" id="line-149"><button class="play" onclick="playLine(149,this)">▶ Play</button><span>核实事实</span></div>
+<div class="line" id="line-150"><button class="play" onclick="playLine(150,this)">▶ Play</button><span>Fact-check every science claim.</span></div>
+<div class="line zh" id="line-151"><button class="play" onclick="playLine(151,this)">▶ Play</button><span>核实每一个科学说法。</span></div>
+</div>
+<h2 class="heading"><div class="line heading-line" id="line-152"><button class="play" onclick="playLine(152,this)">▶ Play</button><span><strong>5. Publishing 发布</strong></span></div></h2>
+<div class="block">
+<div class="line" id="line-153"><button class="play" onclick="playLine(153,this)">▶ Play</button><span><strong>upload</strong></span></div>
+<div class="line zh" id="line-154"><button class="play" onclick="playLine(154,this)">▶ Play</button><span>上传</span></div>
+<div class="line" id="line-155"><button class="play" onclick="playLine(155,this)">▶ Play</button><span>Upload the Short today.</span></div>
+<div class="line zh" id="line-156"><button class="play" onclick="playLine(156,this)">▶ Play</button><span>今天上传这个 Short。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-157"><button class="play" onclick="playLine(157,this)">▶ Play</button><span><strong>publish</strong></span></div>
+<div class="line zh" id="line-158"><button class="play" onclick="playLine(158,this)">▶ Play</button><span>发布</span></div>
+<div class="line" id="line-159"><button class="play" onclick="playLine(159,this)">▶ Play</button><span>Publish the video in public.</span></div>
+<div class="line zh" id="line-160"><button class="play" onclick="playLine(160,this)">▶ Play</button><span>公开这个视频。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-161"><button class="play" onclick="playLine(161,this)">▶ Play</button><span><strong>schedule</strong></span></div>
+<div class="line zh" id="line-162"><button class="play" onclick="playLine(162,this)">▶ Play</button><span>定时发布；安排</span></div>
+<div class="line" id="line-163"><button class="play" onclick="playLine(163,this)">▶ Play</button><span>Schedule the video for Christmas Day.</span></div>
+<div class="line zh" id="line-164"><button class="play" onclick="playLine(164,this)">▶ Play</button><span>把视频定时在圣诞节发布。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-165"><button class="play" onclick="playLine(165,this)">▶ Play</button><span><strong>source</strong></span></div>
+<div class="line zh" id="line-166"><button class="play" onclick="playLine(166,this)">▶ Play</button><span>来源</span></div>
+<div class="line" id="line-167"><button class="play" onclick="playLine(167,this)">▶ Play</button><span>Check the original source first.</span></div>
+<div class="line zh" id="line-168"><button class="play" onclick="playLine(168,this)">▶ Play</button><span>先检查原始来源。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-169"><button class="play" onclick="playLine(169,this)">▶ Play</button><span><strong>original content</strong></span></div>
+<div class="line zh" id="line-170"><button class="play" onclick="playLine(170,this)">▶ Play</button><span>原创内容</span></div>
+<div class="line" id="line-171"><button class="play" onclick="playLine(171,this)">▶ Play</button><span>Creator money pays for original content.</span></div>
+<div class="line zh" id="line-172"><button class="play" onclick="playLine(172,this)">▶ Play</button><span>创作者收入付给原创内容。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-173"><button class="play" onclick="playLine(173,this)">▶ Play</button><span><strong>duplicate</strong></span></div>
+<div class="line zh" id="line-174"><button class="play" onclick="playLine(174,this)">▶ Play</button><span>重复的；副本</span></div>
+<div class="line" id="line-175"><button class="play" onclick="playLine(175,this)">▶ Play</button><span>Do not post a duplicate.</span></div>
+<div class="line zh" id="line-176"><button class="play" onclick="playLine(176,this)">▶ Play</button><span>不要发重复的内容。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-177"><button class="play" onclick="playLine(177,this)">▶ Play</button><span><strong>repeat</strong></span></div>
+<div class="line zh" id="line-178"><button class="play" onclick="playLine(178,this)">▶ Play</button><span>重复</span></div>
+<div class="line" id="line-179"><button class="play" onclick="playLine(179,this)">▶ Play</button><span>Check again so we do not repeat.</span></div>
+<div class="line zh" id="line-180"><button class="play" onclick="playLine(180,this)">▶ Play</button><span>再检查一次，避免重复。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-181"><button class="play" onclick="playLine(181,this)">▶ Play</button><span><strong>copyright</strong></span></div>
+<div class="line zh" id="line-182"><button class="play" onclick="playLine(182,this)">▶ Play</button><span>版权</span></div>
+<div class="line" id="line-183"><button class="play" onclick="playLine(183,this)">▶ Play</button><span>The copyright check found no issues.</span></div>
+<div class="line zh" id="line-184"><button class="play" onclick="playLine(184,this)">▶ Play</button><span>版权检查没有问题。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-185"><button class="play" onclick="playLine(185,this)">▶ Play</button><span><strong>disclosure</strong></span></div>
+<div class="line zh" id="line-186"><button class="play" onclick="playLine(186,this)">▶ Play</button><span>披露；声明</span></div>
+<div class="line" id="line-187"><button class="play" onclick="playLine(187,this)">▶ Play</button><span>Set the AI disclosure to Yes.</span></div>
+<div class="line zh" id="line-188"><button class="play" onclick="playLine(188,this)">▶ Play</button><span>把 AI 披露设为是。</span></div>
+</div>
+<h2 class="heading"><div class="line heading-line" id="line-189"><button class="play" onclick="playLine(189,this)">▶ Play</button><span><strong>6. Audience 观众</strong></span></div></h2>
+<div class="block">
+<div class="line" id="line-190"><button class="play" onclick="playLine(190,this)">▶ Play</button><span><strong>audience</strong></span></div>
+<div class="line zh" id="line-191"><button class="play" onclick="playLine(191,this)">▶ Play</button><span>观众；受众</span></div>
+<div class="line" id="line-192"><button class="play" onclick="playLine(192,this)">▶ Play</button><span>The audience loves Toronto streets.</span></div>
+<div class="line zh" id="line-193"><button class="play" onclick="playLine(193,this)">▶ Play</button><span>观众喜欢多伦多街道。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-194"><button class="play" onclick="playLine(194,this)">▶ Play</button><span><strong>subscriber</strong></span></div>
+<div class="line zh" id="line-195"><button class="play" onclick="playLine(195,this)">▶ Play</button><span>订阅者</span></div>
+<div class="line" id="line-196"><button class="play" onclick="playLine(196,this)">▶ Play</button><span>One new subscriber joined today.</span></div>
+<div class="line zh" id="line-197"><button class="play" onclick="playLine(197,this)">▶ Play</button><span>今天多了一位订阅者。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-198"><button class="play" onclick="playLine(198,this)">▶ Play</button><span><strong>follower</strong></span></div>
+<div class="line zh" id="line-199"><button class="play" onclick="playLine(199,this)">▶ Play</button><span>关注者；粉丝</span></div>
+<div class="line" id="line-200"><button class="play" onclick="playLine(200,this)">▶ Play</button><span>Bronte gained forty-eight followers.</span></div>
+<div class="line zh" id="line-201"><button class="play" onclick="playLine(201,this)">▶ Play</button><span>Bronte 多了四十八位关注者。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-202"><button class="play" onclick="playLine(202,this)">▶ Play</button><span><strong>views</strong></span></div>
+<div class="line zh" id="line-203"><button class="play" onclick="playLine(203,this)">▶ Play</button><span>观看次数；播放量</span></div>
+<div class="line" id="line-204"><button class="play" onclick="playLine(204,this)">▶ Play</button><span>The Santa Short passed one thousand views.</span></div>
+<div class="line zh" id="line-205"><button class="play" onclick="playLine(205,this)">▶ Play</button><span>圣诞老人 Short 超过一千次观看。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-206"><button class="play" onclick="playLine(206,this)">▶ Play</button><span><strong>watch time</strong></span></div>
+<div class="line zh" id="line-207"><button class="play" onclick="playLine(207,this)">▶ Play</button><span>观看时长</span></div>
+<div class="line" id="line-208"><button class="play" onclick="playLine(208,this)">▶ Play</button><span>Long videos build watch time.</span></div>
+<div class="line zh" id="line-209"><button class="play" onclick="playLine(209,this)">▶ Play</button><span>长视频积累观看时长。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-210"><button class="play" onclick="playLine(210,this)">▶ Play</button><span><strong>retention</strong></span></div>
+<div class="line zh" id="line-211"><button class="play" onclick="playLine(211,this)">▶ Play</button><span>留存率（观众看多久）</span></div>
+<div class="line" id="line-212"><button class="play" onclick="playLine(212,this)">▶ Play</button><span>Good retention means people keep watching.</span></div>
+<div class="line zh" id="line-213"><button class="play" onclick="playLine(213,this)">▶ Play</button><span>留存率高说明观众一直看下去。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-214"><button class="play" onclick="playLine(214,this)">▶ Play</button><span><strong>engagement</strong></span></div>
+<div class="line zh" id="line-215"><button class="play" onclick="playLine(215,this)">▶ Play</button><span>互动</span></div>
+<div class="line" id="line-216"><button class="play" onclick="playLine(216,this)">▶ Play</button><span>Comments show real engagement.</span></div>
+<div class="line zh" id="line-217"><button class="play" onclick="playLine(217,this)">▶ Play</button><span>评论显示真实互动。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-218"><button class="play" onclick="playLine(218,this)">▶ Play</button><span><strong>impression</strong></span></div>
+<div class="line zh" id="line-219"><button class="play" onclick="playLine(219,this)">▶ Play</button><span>曝光量（被看到的次数）</span></div>
+<div class="line" id="line-220"><button class="play" onclick="playLine(220,this)">▶ Play</button><span>An impression means the post was shown.</span></div>
+<div class="line zh" id="line-221"><button class="play" onclick="playLine(221,this)">▶ Play</button><span>曝光量表示帖子被展示了。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-222"><button class="play" onclick="playLine(222,this)">▶ Play</button><span><strong>algorithm</strong></span></div>
+<div class="line zh" id="line-223"><button class="play" onclick="playLine(223,this)">▶ Play</button><span>算法</span></div>
+<div class="line" id="line-224"><button class="play" onclick="playLine(224,this)">▶ Play</button><span>The algorithm pushes strong videos.</span></div>
+<div class="line zh" id="line-225"><button class="play" onclick="playLine(225,this)">▶ Play</button><span>算法会推好视频。</span></div>
+</div>
+<h2 class="heading"><div class="line heading-line" id="line-226"><button class="play" onclick="playLine(226,this)">▶ Play</button><span><strong>7. Comments and sharing 评论与分享</strong></span></div></h2>
+<div class="block">
+<div class="line" id="line-227"><button class="play" onclick="playLine(227,this)">▶ Play</button><span><strong>comment</strong></span></div>
+<div class="line zh" id="line-228"><button class="play" onclick="playLine(228,this)">▶ Play</button><span>评论</span></div>
+<div class="line" id="line-229"><button class="play" onclick="playLine(229,this)">▶ Play</button><span>Write a true, warm comment.</span></div>
+<div class="line zh" id="line-230"><button class="play" onclick="playLine(230,this)">▶ Play</button><span>写一条真实、温暖的评论。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-231"><button class="play" onclick="playLine(231,this)">▶ Play</button><span><strong>pinned comment</strong></span></div>
+<div class="line zh" id="line-232"><button class="play" onclick="playLine(232,this)">▶ Play</button><span>置顶评论</span></div>
+<div class="line" id="line-233"><button class="play" onclick="playLine(233,this)">▶ Play</button><span>The question is the pinned comment.</span></div>
+<div class="line zh" id="line-234"><button class="play" onclick="playLine(234,this)">▶ Play</button><span>问题是置顶评论。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-235"><button class="play" onclick="playLine(235,this)">▶ Play</button><span><strong>reply</strong></span></div>
+<div class="line zh" id="line-236"><button class="play" onclick="playLine(236,this)">▶ Play</button><span>回复</span></div>
+<div class="line" id="line-237"><button class="play" onclick="playLine(237,this)">▶ Play</button><span>Reply to the first comments.</span></div>
+<div class="line zh" id="line-238"><button class="play" onclick="playLine(238,this)">▶ Play</button><span>回复最早的评论。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-239"><button class="play" onclick="playLine(239,this)">▶ Play</button><span><strong>share</strong></span></div>
+<div class="line zh" id="line-240"><button class="play" onclick="playLine(240,this)">▶ Play</button><span>分享；转发</span></div>
+<div class="line" id="line-241"><button class="play" onclick="playLine(241,this)">▶ Play</button><span>People share useful lists.</span></div>
+<div class="line zh" id="line-242"><button class="play" onclick="playLine(242,this)">▶ Play</button><span>人们会分享有用的清单。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-243"><button class="play" onclick="playLine(243,this)">▶ Play</button><span><strong>save</strong></span></div>
+<div class="line zh" id="line-244"><button class="play" onclick="playLine(244,this)">▶ Play</button><span>保存；收藏</span></div>
+<div class="line" id="line-245"><button class="play" onclick="playLine(245,this)">▶ Play</button><span>Save this checklist for winter filming.</span></div>
+<div class="line zh" id="line-246"><button class="play" onclick="playLine(246,this)">▶ Play</button><span>收藏这份冬季拍摄清单。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-247"><button class="play" onclick="playLine(247,this)">▶ Play</button><span><strong>bookmark</strong></span></div>
+<div class="line zh" id="line-248"><button class="play" onclick="playLine(248,this)">▶ Play</button><span>书签；收藏</span></div>
+<div class="line" id="line-249"><button class="play" onclick="playLine(249,this)">▶ Play</button><span>Bookmark the page for later.</span></div>
+<div class="line zh" id="line-250"><button class="play" onclick="playLine(250,this)">▶ Play</button><span>把页面收藏起来以后看。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-251"><button class="play" onclick="playLine(251,this)">▶ Play</button><span><strong>verified</strong></span></div>
+<div class="line zh" id="line-252"><button class="play" onclick="playLine(252,this)">▶ Play</button><span>已认证的</span></div>
+<div class="line" id="line-253"><button class="play" onclick="playLine(253,this)">▶ Play</button><span>A verified account has a checkmark.</span></div>
+<div class="line zh" id="line-254"><button class="play" onclick="playLine(254,this)">▶ Play</button><span>已认证账号有对勾标记。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-255"><button class="play" onclick="playLine(255,this)">▶ Play</button><span><strong>analytics</strong></span></div>
+<div class="line zh" id="line-256"><button class="play" onclick="playLine(256,this)">▶ Play</button><span>数据分析</span></div>
+<div class="line" id="line-257"><button class="play" onclick="playLine(257,this)">▶ Play</button><span>Analytics show which Shorts work.</span></div>
+<div class="line zh" id="line-258"><button class="play" onclick="playLine(258,this)">▶ Play</button><span>数据分析显示哪些 Short 有效。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-259"><button class="play" onclick="playLine(259,this)">▶ Play</button><span><strong>A/B test</strong></span></div>
+<div class="line zh" id="line-260"><button class="play" onclick="playLine(260,this)">▶ Play</button><span>A/B 测试（对比两个版本）</span></div>
+<div class="line" id="line-261"><button class="play" onclick="playLine(261,this)">▶ Play</button><span>The A/B test compares three thumbnails.</span></div>
+<div class="line zh" id="line-262"><button class="play" onclick="playLine(262,this)">▶ Play</button><span>A/B 测试对比三张缩略图。</span></div>
+</div>
+<h2 class="heading"><div class="line heading-line" id="line-263"><button class="play" onclick="playLine(263,this)">▶ Play</button><span><strong>8. Money and safety 收入与安全</strong></span></div></h2>
+<div class="block">
+<div class="line" id="line-264"><button class="play" onclick="playLine(264,this)">▶ Play</button><span><strong>monetization</strong></span></div>
+<div class="line zh" id="line-265"><button class="play" onclick="playLine(265,this)">▶ Play</button><span>变现；开通收入</span></div>
+<div class="line" id="line-266"><button class="play" onclick="playLine(266,this)">▶ Play</button><span>Monetization needs subscribers and watch hours.</span></div>
+<div class="line zh" id="line-267"><button class="play" onclick="playLine(267,this)">▶ Play</button><span>变现需要订阅者和观看时长。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-268"><button class="play" onclick="playLine(268,this)">▶ Play</button><span><strong>creator</strong></span></div>
+<div class="line zh" id="line-269"><button class="play" onclick="playLine(269,this)">▶ Play</button><span>创作者</span></div>
+<div class="line" id="line-270"><button class="play" onclick="playLine(270,this)">▶ Play</button><span>Ted is a Toronto creator.</span></div>
+<div class="line zh" id="line-271"><button class="play" onclick="playLine(271,this)">▶ Play</button><span>Ted 是多伦多创作者。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-272"><button class="play" onclick="playLine(272,this)">▶ Play</button><span><strong>channel</strong></span></div>
+<div class="line zh" id="line-273"><button class="play" onclick="playLine(273,this)">▶ Play</button><span>频道</span></div>
+<div class="line" id="line-274"><button class="play" onclick="playLine(274,this)">▶ Play</button><span>Jerry in Toronto is the channel.</span></div>
+<div class="line zh" id="line-275"><button class="play" onclick="playLine(275,this)">▶ Play</button><span>Jerry in Toronto 是频道名。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-276"><button class="play" onclick="playLine(276,this)">▶ Play</button><span><strong>public</strong></span></div>
+<div class="line zh" id="line-277"><button class="play" onclick="playLine(277,this)">▶ Play</button><span>公开的</span></div>
+<div class="line" id="line-278"><button class="play" onclick="playLine(278,this)">▶ Play</button><span>The video is public now.</span></div>
+<div class="line zh" id="line-279"><button class="play" onclick="playLine(279,this)">▶ Play</button><span>视频现在是公开的。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-280"><button class="play" onclick="playLine(280,this)">▶ Play</button><span><strong>private</strong></span></div>
+<div class="line zh" id="line-281"><button class="play" onclick="playLine(281,this)">▶ Play</button><span>私人的；不公开的</span></div>
+<div class="line" id="line-282"><button class="play" onclick="playLine(282,this)">▶ Play</button><span>Keep the private copy private.</span></div>
+<div class="line zh" id="line-283"><button class="play" onclick="playLine(283,this)">▶ Play</button><span>私人副本保持不公开。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-284"><button class="play" onclick="playLine(284,this)">▶ Play</button><span><strong>spam</strong></span></div>
+<div class="line zh" id="line-285"><button class="play" onclick="playLine(285,this)">▶ Play</button><span>垃圾内容；刷屏</span></div>
+<div class="line" id="line-286"><button class="play" onclick="playLine(286,this)">▶ Play</button><span>No spam comments, please.</span></div>
+<div class="line zh" id="line-287"><button class="play" onclick="playLine(287,this)">▶ Play</button><span>请不要发垃圾评论。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-288"><button class="play" onclick="playLine(288,this)">▶ Play</button><span><strong>clickbait</strong></span></div>
+<div class="line zh" id="line-289"><button class="play" onclick="playLine(289,this)">▶ Play</button><span>标题党；骗点击</span></div>
+<div class="line" id="line-290"><button class="play" onclick="playLine(290,this)">▶ Play</button><span>Honest titles beat clickbait.</span></div>
+<div class="line zh" id="line-291"><button class="play" onclick="playLine(291,this)">▶ Play</button><span>诚实标题胜过标题党。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-292"><button class="play" onclick="playLine(292,this)">▶ Play</button><span><strong>quality gate</strong></span></div>
+<div class="line zh" id="line-293"><button class="play" onclick="playLine(293,this)">▶ Play</button><span>质量门槛（只发好视频）</span></div>
+<div class="line" id="line-294"><button class="play" onclick="playLine(294,this)">▶ Play</button><span>Weak clips fail the quality gate.</span></div>
+<div class="line zh" id="line-295"><button class="play" onclick="playLine(295,this)">▶ Play</button><span>弱片段过不了质量门槛。</span></div>
+</div>
+<div class="block">
+<div class="line" id="line-296"><button class="play" onclick="playLine(296,this)">▶ Play</button><span><strong>achievement</strong></span></div>
+<div class="line zh" id="line-297"><button class="play" onclick="playLine(297,this)">▶ Play</button><span>成就；成果</span></div>
+<div class="line" id="line-298"><button class="play" onclick="playLine(298,this)">▶ Play</button><span>Ted likes to see every day&#x27;s achievement.</span></div>
+<div class="line zh" id="line-299"><button class="play" onclick="playLine(299,this)">▶ Play</button><span>Ted 喜欢每天看到成果。</span></div>
+</div>
+<div class="line" id="line-300"><button class="play" onclick="playLine(300,this)">▶ Play</button><span>End of book. Slowly is good. Avoid all risks.</span></div>
+<div class="line" id="line-301"><button class="play" onclick="playLine(301,this)">▶ Play</button><span>书的结尾。慢慢来很好。避开所有风险。</span></div>
+</main>
+<script>
+const TEXTS=["Video Vocabulary — Making Videos in English", "做视频英语词汇", "One word, one example. You tap Play, you listen, you repeat.", "一个词，一个例句。你点播放，你听，你跟读。", "1. Words Ted asked 你问过的词", "distill", "蒸馏；提炼要点", "Can you distill this creator's method?", "你能蒸馏一下这个创作者的方法吗？", "clip", "切片；短片段", "This clip shows the giant Santa.", "这个切片拍到了巨型圣诞老人。", "clipping", "切片（制作短片段）", "Clipping means cutting a short part from a long video.", "切片就是从长视频里剪出一小段。", "metadata", "元数据（标题、说明等数据）", "The title and description are metadata.", "标题和说明就是元数据。", "watermark", "水印", "This science video has no watermark.", "这个科普视频没有水印。", "thumbnail", "缩略图；封面图", "The thumbnail must be clear and honest.", "缩略图必须清楚、诚实。", "title", "标题", "A good title tells the true story.", "好标题说的是真实故事。", "hook", "开头钩子（吸引人看下去）", "The first two seconds are the hook.", "前两秒就是钩子。", "caption", "字幕；说明文字", "The caption is in English.", "字幕是英文的。", "2. Filming 拍摄", "footage", "拍摄素材", "Ted filmed this footage in Toronto.", "Ted 在多伦多拍了这段素材。", "scene", "场景", "This scene shows falling snow.", "这个场景有雪在下。", "frame", "画面；一帧", "The Santa fills the whole frame.", "圣诞老人占满整个画面。", "close-up", "特写镜头", "A close-up shows the Santa's face.", "特写拍到了圣诞老人的脸。", "wide shot", "全景镜头", "A wide shot shows the whole street.", "全景拍到了整条街。", "vertical", "竖屏的", "Shorts are vertical videos.", "Shorts 是竖屏视频。", "horizontal", "横屏的", "Long videos are horizontal.", "长视频是横屏的。", "resolution", "分辨率", "This video is high resolution.", "这个视频分辨率很高。", "B-roll", "补充画面", "We use street scenes as B-roll.", "我们用街道画面做补充画面。", "3. Editing 剪辑", "edit", "剪辑；编辑", "I edit the video before uploading.", "上传前我先剪辑视频。", "trim", "修剪；剪短", "Trim the shaky part at the end.", "把结尾抖动的部分剪掉。", "crop", "裁剪画面", "Crop the picture to vertical.", "把画面裁成竖屏。", "overlay", "叠加文字或图片", "The question is an overlay on the video.", "问题是叠加在视频上的文字。", "transition", "转场", "Use a simple transition between scenes.", "场景之间用简单的转场。", "subtitle", "字幕", "Burned-in subtitles help people follow.", "烧录字幕帮助大家跟上内容。", "narration", "旁白；解说", "The narration explains the story.", "旁白讲解这个故事。", "voiceover", "画外音", "The voiceover is in English.", "画外音是英文的。", "background music", "背景音乐", "The background music is very low.", "背景音乐声音很低。", "4. Sound and finishing 声音与完成", "mute", "静音", "Mute the music with copyright risk.", "把有版权风险的音乐静音。", "volume", "音量", "Keep the natural sound at low volume.", "自然声音保持低音量。", "script", "脚本；稿子", "The script is original.", "脚本是原创的。", "storyboard", "分镜脚本", "The storyboard plans each scene.", "分镜脚本计划每个场景。", "draft", "草稿", "This is only a draft.", "这只是草稿。", "review", "检查；审核", "Review the video before publishing.", "发布前检查视频。", "render", "渲染（生成视频文件）", "Render the final video now.", "现在渲染最终视频。", "export", "导出", "Export a fresh copy for TikTok.", "为 TikTok 导出一个新副本。", "fact-check", "核实事实", "Fact-check every science claim.", "核实每一个科学说法。", "5. Publishing 发布", "upload", "上传", "Upload the Short today.", "今天上传这个 Short。", "publish", "发布", "Publish the video in public.", "公开这个视频。", "schedule", "定时发布；安排", "Schedule the video for Christmas Day.", "把视频定时在圣诞节发布。", "source", "来源", "Check the original source first.", "先检查原始来源。", "original content", "原创内容", "Creator money pays for original content.", "创作者收入付给原创内容。", "duplicate", "重复的；副本", "Do not post a duplicate.", "不要发重复的内容。", "repeat", "重复", "Check again so we do not repeat.", "再检查一次，避免重复。", "copyright", "版权", "The copyright check found no issues.", "版权检查没有问题。", "disclosure", "披露；声明", "Set the AI disclosure to Yes.", "把 AI 披露设为是。", "6. Audience 观众", "audience", "观众；受众", "The audience loves Toronto streets.", "观众喜欢多伦多街道。", "subscriber", "订阅者", "One new subscriber joined today.", "今天多了一位订阅者。", "follower", "关注者；粉丝", "Bronte gained forty-eight followers.", "Bronte 多了四十八位关注者。", "views", "观看次数；播放量", "The Santa Short passed one thousand views.", "圣诞老人 Short 超过一千次观看。", "watch time", "观看时长", "Long videos build watch time.", "长视频积累观看时长。", "retention", "留存率（观众看多久）", "Good retention means people keep watching.", "留存率高说明观众一直看下去。", "engagement", "互动", "Comments show real engagement.", "评论显示真实互动。", "impression", "曝光量（被看到的次数）", "An impression means the post was shown.", "曝光量表示帖子被展示了。", "algorithm", "算法", "The algorithm pushes strong videos.", "算法会推好视频。", "7. Comments and sharing 评论与分享", "comment", "评论", "Write a true, warm comment.", "写一条真实、温暖的评论。", "pinned comment", "置顶评论", "The question is the pinned comment.", "问题是置顶评论。", "reply", "回复", "Reply to the first comments.", "回复最早的评论。", "share", "分享；转发", "People share useful lists.", "人们会分享有用的清单。", "save", "保存；收藏", "Save this checklist for winter filming.", "收藏这份冬季拍摄清单。", "bookmark", "书签；收藏", "Bookmark the page for later.", "把页面收藏起来以后看。", "verified", "已认证的", "A verified account has a checkmark.", "已认证账号有对勾标记。", "analytics", "数据分析", "Analytics show which Shorts work.", "数据分析显示哪些 Short 有效。", "A/B test", "A/B 测试（对比两个版本）", "The A/B test compares three thumbnails.", "A/B 测试对比三张缩略图。", "8. Money and safety 收入与安全", "monetization", "变现；开通收入", "Monetization needs subscribers and watch hours.", "变现需要订阅者和观看时长。", "creator", "创作者", "Ted is a Toronto creator.", "Ted 是多伦多创作者。", "channel", "频道", "Jerry in Toronto is the channel.", "Jerry in Toronto 是频道名。", "public", "公开的", "The video is public now.", "视频现在是公开的。", "private", "私人的；不公开的", "Keep the private copy private.", "私人副本保持不公开。", "spam", "垃圾内容；刷屏", "No spam comments, please.", "请不要发垃圾评论。", "clickbait", "标题党；骗点击", "Honest titles beat clickbait.", "诚实标题胜过标题党。", "quality gate", "质量门槛（只发好视频）", "Weak clips fail the quality gate.", "弱片段过不了质量门槛。", "achievement", "成就；成果", "Ted likes to see every day's achievement.", "Ted 喜欢每天看到成果。", "End of book. Slowly is good. Avoid all risks.", "书的结尾。慢慢来很好。避开所有风险。"];
+let stopped=false;
+function pickVoice(lang){const vs=speechSynthesis.getVoices();return vs.find(v=>v.lang===lang)||vs.find(v=>v.lang&&v.lang.startsWith(lang.slice(0,2)))||null;}
+function clearPlaying(){document.querySelectorAll('.play.playing').forEach(b=>b.classList.remove('playing'));document.querySelectorAll('.line.focus').forEach(l=>l.classList.remove('focus'));}
+function stopAll(){stopped=true;speechSynthesis.cancel();clearPlaying();}
+function playLine(i,btn){stopped=false;speechSynthesis.cancel();clearPlaying();
+const line=document.getElementById('line-'+i);line.classList.add('focus');btn.classList.add('playing');
+const text=TEXTS[i];const lang=/[\u4e00-\u9fff]/.test(text)?'zh-CN':'en-CA';
+const rate=parseFloat(document.getElementById('speed').value);
+const n=parseInt(document.getElementById('rep').value,10);let done=0;
+function once(){if(stopped)return;if(done>=n){clearPlaying();return;}done++;
+const u=new SpeechSynthesisUtterance(text);u.lang=lang;u.rate=rate;
+const v=pickVoice(lang);if(v)u.voice=v;
+u.onend=once;u.onerror=function(){clearPlaying();};
+speechSynthesis.speak(u);}
+once();}
+document.getElementById('speed').addEventListener('input',function(){document.getElementById('sv').textContent=parseFloat(this.value).toFixed(1)+'×';});
+if(speechSynthesis.onvoiceschanged!==undefined)speechSynthesis.onvoiceschanged=function(){};
+</script></body></html>
