@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Video Making Vocabulary — Listening · 做视频词汇听力练习</title>
+<style>
+body { font-family: "Noto Sans CJK SC", sans-serif; background:#f4f7fb; color:#1a1a1a; margin:0; padding:18px; }
+header { max-width: 860px; margin: 0 auto 18px; text-align:center; }
+header h1 { color:#14467c; font-size: 30px; margin: 8px 0 4px; }
+header p { color:#444; font-size: 17px; line-height:1.6; margin: 4px 0; }
+.card { background:#fff; border-radius:14px; box-shadow:0 2px 10px rgba(0,0,0,.08); max-width:860px; margin:0 auto 20px; padding:20px 22px; }
+.card h2 { color:#14467c; font-size:22px; margin:0 0 12px; line-height:1.4; }
+.card h2 .cnt { color:#333; font-size:19px; }
+audio { width:100%; height:52px; }
+.btns { display:flex; gap:10px; flex-wrap:wrap; margin:14px 0 6px; }
+button { font-size:17px; padding:12px 16px; border-radius:10px; border:2px solid #14467c; background:#fff; color:#14467c; cursor:pointer; }
+button.on { background:#14467c; color:#fff; }
+button.loop.on { background:#c0392b; border-color:#c0392b; color:#fff; }
+.counter { font-size:17px; font-weight:bold; color:#c0392b; margin:4px 0 2px; }
+.speedrow { display:flex; align-items:center; gap:14px; margin:10px 0 2px; }
+.speedrow label { font-size:16.5px; font-weight:bold; color:#14467c; white-space:nowrap; }
+.speedrow input[type=range] { flex:1; height:38px; accent-color:#14467c; cursor:pointer; }
+ol { margin:10px 0 4px; padding-left:26px; }
+li { font-size:16.5px; margin:7px 0; line-height:1.5; padding:4px 6px; border-radius:8px; }
+li .ph { font-weight:bold; color:#14467c; margin-right:10px; }
+li .cn { color:#444; }
+li .exline { margin:3px 0 1px 6px; font-size:15.5px; line-height:1.55; }
+li .exline .exen { color:#20548f; }
+li .exline .excn { color:#777; margin-left:8px; }
+li.focus { background:#fdeeda; outline:2px solid #e67e22; }
+.pbtn { font-size:14.5px; padding:6px 10px; border-radius:8px; border:2px solid #14467c; background:#fff; color:#14467c; cursor:pointer; margin-right:4px; vertical-align:middle; }
+.pbtn.rpt.on { background:#c0392b; border-color:#c0392b; color:#fff; }
+.pcount { color:#c0392b; font-weight:bold; font-size:14.5px; margin-left:6px; }
+footer { text-align:center; color:#777; font-size:14px; margin: 8px 0 20px; }
+</style></head><body>
+<header>
+<h1>🎧 Video Making Vocabulary</h1>
+<p><b>Listening Practice · 做视频词汇听力练习</b></p>
+<p>Tap ▶ to listen. 跟着读，出声读。<br>Tap the circle key <b>🔁 Repeat</b> and the section plays again and again.<br>点一下 🔁 循环播放，这一节就会一遍一遍地放。</p>
+<p>Tap <b>▶</b> beside one word to hear only that word and its example sentence.<br>Tap <b>🔁 One · 单句</b> and that one repeats again and again — focus on one at a time.<br>点词旁边的 <b>🔁 单句</b>，这一句就会反复播放，一次只专心练一句。</p>
+<p>An example sentence is written under every word — read it while you listen.<br>每个词下面都有一句例句，可以边听边看。</p>
+</header>
+
+
+<section class="card">
+  <h2>Section 1 · Words You Asked<br><span class="cnt">1. 你问过的词</span></h2>
+  <audio id="a1" controls preload="metadata" data-file="section-1.mp3"></audio>
+  <div class="btns">
+    <button class="loop" onclick="toggleLoop(1, this)">🔁 Repeat · 循环播放: OFF</button>
+  </div>
+  <div class="speedrow"><label>🐢 Speed · 语速 <span id="s1v">1.00×</span></label><input type="range" min="0.5" max="1.5" step="0.05" value="1" oninput="sliderSpeed(1, this)"></div>
+  <div class="counter" id="c1">🔁 Repeated: 0 times · 已重复：0 次</div>
+  <ol>
+<li id="row1-1"><button class="pbtn" onclick="playPhrase(1,1)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr1-1" onclick="togglePhraseLoop(1,1)">🔁 One · 单句</button> <span class="ph">distill</span><span class="cn">蒸馏；提炼要点</span><span class="pcount" id="pc1-1"></span><div class="exline"><span class="exen">Can you distill this creator&#x27;s method?</span><span class="excn">——你能蒸馏一下这个创作者的方法吗？</span></div></li>
+<li id="row1-2"><button class="pbtn" onclick="playPhrase(1,2)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr1-2" onclick="togglePhraseLoop(1,2)">🔁 One · 单句</button> <span class="ph">clip</span><span class="cn">切片；短片段</span><span class="pcount" id="pc1-2"></span><div class="exline"><span class="exen">This clip shows the giant Santa.</span><span class="excn">——这个切片拍到了巨型圣诞老人。</span></div></li>
+<li id="row1-3"><button class="pbtn" onclick="playPhrase(1,3)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr1-3" onclick="togglePhraseLoop(1,3)">🔁 One · 单句</button> <span class="ph">clipping</span><span class="cn">切片（制作短片段）</span><span class="pcount" id="pc1-3"></span><div class="exline"><span class="exen">Clipping means cutting a short part from a long video.</span><span class="excn">——切片就是从长视频里剪出一小段。</span></div></li>
+<li id="row1-4"><button class="pbtn" onclick="playPhrase(1,4)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr1-4" onclick="togglePhraseLoop(1,4)">🔁 One · 单句</button> <span class="ph">metadata</span><span class="cn">元数据（标题、说明等数据）</span><span class="pcount" id="pc1-4"></span><div class="exline"><span class="exen">The title and description are metadata.</span><span class="excn">——标题和说明就是元数据。</span></div></li>
+<li id="row1-5"><button class="pbtn" onclick="playPhrase(1,5)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr1-5" onclick="togglePhraseLoop(1,5)">🔁 One · 单句</button> <span class="ph">watermark</span><span class="cn">水印</span><span class="pcount" id="pc1-5"></span><div class="exline"><span class="exen">This science video has no watermark.</span><span class="excn">——这个科普视频没有水印。</span></div></li>
+<li id="row1-6"><button class="pbtn" onclick="playPhrase(1,6)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr1-6" onclick="togglePhraseLoop(1,6)">🔁 One · 单句</button> <span class="ph">thumbnail</span><span class="cn">缩略图；封面图</span><span class="pcount" id="pc1-6"></span><div class="exline"><span class="exen">The thumbnail must be clear and honest.</span><span class="excn">——缩略图必须清楚、诚实。</span></div></li>
+<li id="row1-7"><button class="pbtn" onclick="playPhrase(1,7)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr1-7" onclick="togglePhraseLoop(1,7)">🔁 One · 单句</button> <span class="ph">title</span><span class="cn">标题</span><span class="pcount" id="pc1-7"></span><div class="exline"><span class="exen">A good title tells the true story.</span><span class="excn">——好标题说的是真实故事。</span></div></li>
+<li id="row1-8"><button class="pbtn" onclick="playPhrase(1,8)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr1-8" onclick="togglePhraseLoop(1,8)">🔁 One · 单句</button> <span class="ph">hook</span><span class="cn">开头钩子（吸引人看下去）</span><span class="pcount" id="pc1-8"></span><div class="exline"><span class="exen">The first two seconds are the hook.</span><span class="excn">——前两秒就是钩子。</span></div></li>
+<li id="row1-9"><button class="pbtn" onclick="playPhrase(1,9)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr1-9" onclick="togglePhraseLoop(1,9)">🔁 One · 单句</button> <span class="ph">caption</span><span class="cn">字幕；说明文字</span><span class="pcount" id="pc1-9"></span><div class="exline"><span class="exen">The caption is in English.</span><span class="excn">——字幕是英文的。</span></div></li>
+  </ol>
+</section>
+
+<section class="card">
+  <h2>Section 2 · Filming<br><span class="cnt">2. 拍摄</span></h2>
+  <audio id="a2" controls preload="metadata" data-file="section-2.mp3"></audio>
+  <div class="btns">
+    <button class="loop" onclick="toggleLoop(2, this)">🔁 Repeat · 循环播放: OFF</button>
+  </div>
+  <div class="speedrow"><label>🐢 Speed · 语速 <span id="s2v">1.00×</span></label><input type="range" min="0.5" max="1.5" step="0.05" value="1" oninput="sliderSpeed(2, this)"></div>
+  <div class="counter" id="c2">🔁 Repeated: 0 times · 已重复：0 次</div>
+  <ol>
+<li id="row2-1"><button class="pbtn" onclick="playPhrase(2,1)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr2-1" onclick="togglePhraseLoop(2,1)">🔁 One · 单句</button> <span class="ph">footage</span><span class="cn">拍摄素材</span><span class="pcount" id="pc2-1"></span><div class="exline"><span class="exen">Ted filmed this footage in Toronto.</span><span class="excn">——Ted 在多伦多拍了这段素材。</span></div></li>
+<li id="row2-2"><button class="pbtn" onclick="playPhrase(2,2)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr2-2" onclick="togglePhraseLoop(2,2)">🔁 One · 单句</button> <span class="ph">scene</span><span class="cn">场景</span><span class="pcount" id="pc2-2"></span><div class="exline"><span class="exen">This scene shows falling snow.</span><span class="excn">——这个场景有雪在下。</span></div></li>
+<li id="row2-3"><button class="pbtn" onclick="playPhrase(2,3)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr2-3" onclick="togglePhraseLoop(2,3)">🔁 One · 单句</button> <span class="ph">frame</span><span class="cn">画面；一帧</span><span class="pcount" id="pc2-3"></span><div class="exline"><span class="exen">The Santa fills the whole frame.</span><span class="excn">——圣诞老人占满整个画面。</span></div></li>
+<li id="row2-4"><button class="pbtn" onclick="playPhrase(2,4)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr2-4" onclick="togglePhraseLoop(2,4)">🔁 One · 单句</button> <span class="ph">close-up</span><span class="cn">特写镜头</span><span class="pcount" id="pc2-4"></span><div class="exline"><span class="exen">A close-up shows the Santa&#x27;s face.</span><span class="excn">——特写拍到了圣诞老人的脸。</span></div></li>
+<li id="row2-5"><button class="pbtn" onclick="playPhrase(2,5)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr2-5" onclick="togglePhraseLoop(2,5)">🔁 One · 单句</button> <span class="ph">wide shot</span><span class="cn">全景镜头</span><span class="pcount" id="pc2-5"></span><div class="exline"><span class="exen">A wide shot shows the whole street.</span><span class="excn">——全景拍到了整条街。</span></div></li>
+<li id="row2-6"><button class="pbtn" onclick="playPhrase(2,6)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr2-6" onclick="togglePhraseLoop(2,6)">🔁 One · 单句</button> <span class="ph">vertical</span><span class="cn">竖屏的</span><span class="pcount" id="pc2-6"></span><div class="exline"><span class="exen">Shorts are vertical videos.</span><span class="excn">——Shorts 是竖屏视频。</span></div></li>
+<li id="row2-7"><button class="pbtn" onclick="playPhrase(2,7)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr2-7" onclick="togglePhraseLoop(2,7)">🔁 One · 单句</button> <span class="ph">horizontal</span><span class="cn">横屏的</span><span class="pcount" id="pc2-7"></span><div class="exline"><span class="exen">Long videos are horizontal.</span><span class="excn">——长视频是横屏的。</span></div></li>
+<li id="row2-8"><button class="pbtn" onclick="playPhrase(2,8)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr2-8" onclick="togglePhraseLoop(2,8)">🔁 One · 单句</button> <span class="ph">resolution</span><span class="cn">分辨率</span><span class="pcount" id="pc2-8"></span><div class="exline"><span class="exen">This video is high resolution.</span><span class="excn">——这个视频分辨率很高。</span></div></li>
+<li id="row2-9"><button class="pbtn" onclick="playPhrase(2,9)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr2-9" onclick="togglePhraseLoop(2,9)">🔁 One · 单句</button> <span class="ph">B-roll</span><span class="cn">补充画面</span><span class="pcount" id="pc2-9"></span><div class="exline"><span class="exen">We use street scenes as B-roll.</span><span class="excn">——我们用街道画面做补充画面。</span></div></li>
+  </ol>
+</section>
+
+<section class="card">
+  <h2>Section 3 · Editing<br><span class="cnt">3. 剪辑</span></h2>
+  <audio id="a3" controls preload="metadata" data-file="section-3.mp3"></audio>
+  <div class="btns">
+    <button class="loop" onclick="toggleLoop(3, this)">🔁 Repeat · 循环播放: OFF</button>
+  </div>
+  <div class="speedrow"><label>🐢 Speed · 语速 <span id="s3v">1.00×</span></label><input type="range" min="0.5" max="1.5" step="0.05" value="1" oninput="sliderSpeed(3, this)"></div>
+  <div class="counter" id="c3">🔁 Repeated: 0 times · 已重复：0 次</div>
+  <ol>
+<li id="row3-1"><button class="pbtn" onclick="playPhrase(3,1)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr3-1" onclick="togglePhraseLoop(3,1)">🔁 One · 单句</button> <span class="ph">edit</span><span class="cn">剪辑；编辑</span><span class="pcount" id="pc3-1"></span><div class="exline"><span class="exen">I edit the video before uploading.</span><span class="excn">——上传前我先剪辑视频。</span></div></li>
+<li id="row3-2"><button class="pbtn" onclick="playPhrase(3,2)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr3-2" onclick="togglePhraseLoop(3,2)">🔁 One · 单句</button> <span class="ph">trim</span><span class="cn">修剪；剪短</span><span class="pcount" id="pc3-2"></span><div class="exline"><span class="exen">Trim the shaky part at the end.</span><span class="excn">——把结尾抖动的部分剪掉。</span></div></li>
+<li id="row3-3"><button class="pbtn" onclick="playPhrase(3,3)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr3-3" onclick="togglePhraseLoop(3,3)">🔁 One · 单句</button> <span class="ph">crop</span><span class="cn">裁剪画面</span><span class="pcount" id="pc3-3"></span><div class="exline"><span class="exen">Crop the picture to vertical.</span><span class="excn">——把画面裁成竖屏。</span></div></li>
+<li id="row3-4"><button class="pbtn" onclick="playPhrase(3,4)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr3-4" onclick="togglePhraseLoop(3,4)">🔁 One · 单句</button> <span class="ph">overlay</span><span class="cn">叠加文字或图片</span><span class="pcount" id="pc3-4"></span><div class="exline"><span class="exen">The question is an overlay on the video.</span><span class="excn">——问题是叠加在视频上的文字。</span></div></li>
+<li id="row3-5"><button class="pbtn" onclick="playPhrase(3,5)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr3-5" onclick="togglePhraseLoop(3,5)">🔁 One · 单句</button> <span class="ph">transition</span><span class="cn">转场</span><span class="pcount" id="pc3-5"></span><div class="exline"><span class="exen">Use a simple transition between scenes.</span><span class="excn">——场景之间用简单的转场。</span></div></li>
+<li id="row3-6"><button class="pbtn" onclick="playPhrase(3,6)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr3-6" onclick="togglePhraseLoop(3,6)">🔁 One · 单句</button> <span class="ph">subtitle</span><span class="cn">字幕</span><span class="pcount" id="pc3-6"></span><div class="exline"><span class="exen">Burned-in subtitles help people follow.</span><span class="excn">——烧录字幕帮助大家跟上内容。</span></div></li>
+<li id="row3-7"><button class="pbtn" onclick="playPhrase(3,7)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr3-7" onclick="togglePhraseLoop(3,7)">🔁 One · 单句</button> <span class="ph">narration</span><span class="cn">旁白；解说</span><span class="pcount" id="pc3-7"></span><div class="exline"><span class="exen">The narration explains the story.</span><span class="excn">——旁白讲解这个故事。</span></div></li>
+<li id="row3-8"><button class="pbtn" onclick="playPhrase(3,8)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr3-8" onclick="togglePhraseLoop(3,8)">🔁 One · 单句</button> <span class="ph">voiceover</span><span class="cn">画外音</span><span class="pcount" id="pc3-8"></span><div class="exline"><span class="exen">The voiceover is in English.</span><span class="excn">——画外音是英文的。</span></div></li>
+<li id="row3-9"><button class="pbtn" onclick="playPhrase(3,9)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr3-9" onclick="togglePhraseLoop(3,9)">🔁 One · 单句</button> <span class="ph">background music</span><span class="cn">背景音乐</span><span class="pcount" id="pc3-9"></span><div class="exline"><span class="exen">The background music is very low.</span><span class="excn">——背景音乐声音很低。</span></div></li>
+  </ol>
+</section>
+
+<section class="card">
+  <h2>Section 4 · Sound and Finishing<br><span class="cnt">4. 声音与完成</span></h2>
+  <audio id="a4" controls preload="metadata" data-file="section-4.mp3"></audio>
+  <div class="btns">
+    <button class="loop" onclick="toggleLoop(4, this)">🔁 Repeat · 循环播放: OFF</button>
+  </div>
+  <div class="speedrow"><label>🐢 Speed · 语速 <span id="s4v">1.00×</span></label><input type="range" min="0.5" max="1.5" step="0.05" value="1" oninput="sliderSpeed(4, this)"></div>
+  <div class="counter" id="c4">🔁 Repeated: 0 times · 已重复：0 次</div>
+  <ol>
+<li id="row4-1"><button class="pbtn" onclick="playPhrase(4,1)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr4-1" onclick="togglePhraseLoop(4,1)">🔁 One · 单句</button> <span class="ph">mute</span><span class="cn">静音</span><span class="pcount" id="pc4-1"></span><div class="exline"><span class="exen">Mute the music with copyright risk.</span><span class="excn">——把有版权风险的音乐静音。</span></div></li>
+<li id="row4-2"><button class="pbtn" onclick="playPhrase(4,2)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr4-2" onclick="togglePhraseLoop(4,2)">🔁 One · 单句</button> <span class="ph">volume</span><span class="cn">音量</span><span class="pcount" id="pc4-2"></span><div class="exline"><span class="exen">Keep the natural sound at low volume.</span><span class="excn">——自然声音保持低音量。</span></div></li>
+<li id="row4-3"><button class="pbtn" onclick="playPhrase(4,3)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr4-3" onclick="togglePhraseLoop(4,3)">🔁 One · 单句</button> <span class="ph">script</span><span class="cn">脚本；稿子</span><span class="pcount" id="pc4-3"></span><div class="exline"><span class="exen">The script is original.</span><span class="excn">——脚本是原创的。</span></div></li>
+<li id="row4-4"><button class="pbtn" onclick="playPhrase(4,4)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr4-4" onclick="togglePhraseLoop(4,4)">🔁 One · 单句</button> <span class="ph">storyboard</span><span class="cn">分镜脚本</span><span class="pcount" id="pc4-4"></span><div class="exline"><span class="exen">The storyboard plans each scene.</span><span class="excn">——分镜脚本计划每个场景。</span></div></li>
+<li id="row4-5"><button class="pbtn" onclick="playPhrase(4,5)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr4-5" onclick="togglePhraseLoop(4,5)">🔁 One · 单句</button> <span class="ph">draft</span><span class="cn">草稿</span><span class="pcount" id="pc4-5"></span><div class="exline"><span class="exen">This is only a draft.</span><span class="excn">——这只是草稿。</span></div></li>
+<li id="row4-6"><button class="pbtn" onclick="playPhrase(4,6)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr4-6" onclick="togglePhraseLoop(4,6)">🔁 One · 单句</button> <span class="ph">review</span><span class="cn">检查；审核</span><span class="pcount" id="pc4-6"></span><div class="exline"><span class="exen">Review the video before publishing.</span><span class="excn">——发布前检查视频。</span></div></li>
+<li id="row4-7"><button class="pbtn" onclick="playPhrase(4,7)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr4-7" onclick="togglePhraseLoop(4,7)">🔁 One · 单句</button> <span class="ph">render</span><span class="cn">渲染（生成视频文件）</span><span class="pcount" id="pc4-7"></span><div class="exline"><span class="exen">Render the final video now.</span><span class="excn">——现在渲染最终视频。</span></div></li>
+<li id="row4-8"><button class="pbtn" onclick="playPhrase(4,8)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr4-8" onclick="togglePhraseLoop(4,8)">🔁 One · 单句</button> <span class="ph">export</span><span class="cn">导出</span><span class="pcount" id="pc4-8"></span><div class="exline"><span class="exen">Export a fresh copy for TikTok.</span><span class="excn">——为 TikTok 导出一个新副本。</span></div></li>
+<li id="row4-9"><button class="pbtn" onclick="playPhrase(4,9)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr4-9" onclick="togglePhraseLoop(4,9)">🔁 One · 单句</button> <span class="ph">fact-check</span><span class="cn">核实事实</span><span class="pcount" id="pc4-9"></span><div class="exline"><span class="exen">Fact-check every science claim.</span><span class="excn">——核实每一个科学说法。</span></div></li>
+  </ol>
+</section>
+
+<section class="card">
+  <h2>Section 5 · Publishing<br><span class="cnt">5. 发布</span></h2>
+  <audio id="a5" controls preload="metadata" data-file="section-5.mp3"></audio>
+  <div class="btns">
+    <button class="loop" onclick="toggleLoop(5, this)">🔁 Repeat · 循环播放: OFF</button>
+  </div>
+  <div class="speedrow"><label>🐢 Speed · 语速 <span id="s5v">1.00×</span></label><input type="range" min="0.5" max="1.5" step="0.05" value="1" oninput="sliderSpeed(5, this)"></div>
+  <div class="counter" id="c5">🔁 Repeated: 0 times · 已重复：0 次</div>
+  <ol>
+<li id="row5-1"><button class="pbtn" onclick="playPhrase(5,1)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr5-1" onclick="togglePhraseLoop(5,1)">🔁 One · 单句</button> <span class="ph">upload</span><span class="cn">上传</span><span class="pcount" id="pc5-1"></span><div class="exline"><span class="exen">Upload the Short today.</span><span class="excn">——今天上传这个 Short。</span></div></li>
+<li id="row5-2"><button class="pbtn" onclick="playPhrase(5,2)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr5-2" onclick="togglePhraseLoop(5,2)">🔁 One · 单句</button> <span class="ph">publish</span><span class="cn">发布</span><span class="pcount" id="pc5-2"></span><div class="exline"><span class="exen">Publish the video in public.</span><span class="excn">——公开这个视频。</span></div></li>
+<li id="row5-3"><button class="pbtn" onclick="playPhrase(5,3)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr5-3" onclick="togglePhraseLoop(5,3)">🔁 One · 单句</button> <span class="ph">schedule</span><span class="cn">定时发布；安排</span><span class="pcount" id="pc5-3"></span><div class="exline"><span class="exen">Schedule the video for Christmas Day.</span><span class="excn">——把视频定时在圣诞节发布。</span></div></li>
+<li id="row5-4"><button class="pbtn" onclick="playPhrase(5,4)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr5-4" onclick="togglePhraseLoop(5,4)">🔁 One · 单句</button> <span class="ph">source</span><span class="cn">来源</span><span class="pcount" id="pc5-4"></span><div class="exline"><span class="exen">Check the original source first.</span><span class="excn">——先检查原始来源。</span></div></li>
+<li id="row5-5"><button class="pbtn" onclick="playPhrase(5,5)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr5-5" onclick="togglePhraseLoop(5,5)">🔁 One · 单句</button> <span class="ph">original content</span><span class="cn">原创内容</span><span class="pcount" id="pc5-5"></span><div class="exline"><span class="exen">Creator money pays for original content.</span><span class="excn">——创作者收入付给原创内容。</span></div></li>
+<li id="row5-6"><button class="pbtn" onclick="playPhrase(5,6)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr5-6" onclick="togglePhraseLoop(5,6)">🔁 One · 单句</button> <span class="ph">duplicate</span><span class="cn">重复的；副本</span><span class="pcount" id="pc5-6"></span><div class="exline"><span class="exen">Do not post a duplicate.</span><span class="excn">——不要发重复的内容。</span></div></li>
+<li id="row5-7"><button class="pbtn" onclick="playPhrase(5,7)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr5-7" onclick="togglePhraseLoop(5,7)">🔁 One · 单句</button> <span class="ph">repeat</span><span class="cn">重复</span><span class="pcount" id="pc5-7"></span><div class="exline"><span class="exen">Check again so we do not repeat.</span><span class="excn">——再检查一次，避免重复。</span></div></li>
+<li id="row5-8"><button class="pbtn" onclick="playPhrase(5,8)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr5-8" onclick="togglePhraseLoop(5,8)">🔁 One · 单句</button> <span class="ph">copyright</span><span class="cn">版权</span><span class="pcount" id="pc5-8"></span><div class="exline"><span class="exen">The copyright check found no issues.</span><span class="excn">——版权检查没有问题。</span></div></li>
+<li id="row5-9"><button class="pbtn" onclick="playPhrase(5,9)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr5-9" onclick="togglePhraseLoop(5,9)">🔁 One · 单句</button> <span class="ph">disclosure</span><span class="cn">披露；声明</span><span class="pcount" id="pc5-9"></span><div class="exline"><span class="exen">Set the AI disclosure to Yes.</span><span class="excn">——把 AI 披露设为是。</span></div></li>
+  </ol>
+</section>
+
+<section class="card">
+  <h2>Section 6 · Audience<br><span class="cnt">6. 观众</span></h2>
+  <audio id="a6" controls preload="metadata" data-file="section-6.mp3"></audio>
+  <div class="btns">
+    <button class="loop" onclick="toggleLoop(6, this)">🔁 Repeat · 循环播放: OFF</button>
+  </div>
+  <div class="speedrow"><label>🐢 Speed · 语速 <span id="s6v">1.00×</span></label><input type="range" min="0.5" max="1.5" step="0.05" value="1" oninput="sliderSpeed(6, this)"></div>
+  <div class="counter" id="c6">🔁 Repeated: 0 times · 已重复：0 次</div>
+  <ol>
+<li id="row6-1"><button class="pbtn" onclick="playPhrase(6,1)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr6-1" onclick="togglePhraseLoop(6,1)">🔁 One · 单句</button> <span class="ph">audience</span><span class="cn">观众；受众</span><span class="pcount" id="pc6-1"></span><div class="exline"><span class="exen">The audience loves Toronto streets.</span><span class="excn">——观众喜欢多伦多街道。</span></div></li>
+<li id="row6-2"><button class="pbtn" onclick="playPhrase(6,2)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr6-2" onclick="togglePhraseLoop(6,2)">🔁 One · 单句</button> <span class="ph">subscriber</span><span class="cn">订阅者</span><span class="pcount" id="pc6-2"></span><div class="exline"><span class="exen">One new subscriber joined today.</span><span class="excn">——今天多了一位订阅者。</span></div></li>
+<li id="row6-3"><button class="pbtn" onclick="playPhrase(6,3)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr6-3" onclick="togglePhraseLoop(6,3)">🔁 One · 单句</button> <span class="ph">follower</span><span class="cn">关注者；粉丝</span><span class="pcount" id="pc6-3"></span><div class="exline"><span class="exen">Bronte gained forty-eight followers.</span><span class="excn">——Bronte 多了四十八位关注者。</span></div></li>
+<li id="row6-4"><button class="pbtn" onclick="playPhrase(6,4)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr6-4" onclick="togglePhraseLoop(6,4)">🔁 One · 单句</button> <span class="ph">views</span><span class="cn">观看次数；播放量</span><span class="pcount" id="pc6-4"></span><div class="exline"><span class="exen">The Santa Short passed one thousand views.</span><span class="excn">——圣诞老人 Short 超过一千次观看。</span></div></li>
+<li id="row6-5"><button class="pbtn" onclick="playPhrase(6,5)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr6-5" onclick="togglePhraseLoop(6,5)">🔁 One · 单句</button> <span class="ph">watch time</span><span class="cn">观看时长</span><span class="pcount" id="pc6-5"></span><div class="exline"><span class="exen">Long videos build watch time.</span><span class="excn">——长视频积累观看时长。</span></div></li>
+<li id="row6-6"><button class="pbtn" onclick="playPhrase(6,6)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr6-6" onclick="togglePhraseLoop(6,6)">🔁 One · 单句</button> <span class="ph">retention</span><span class="cn">留存率（观众看多久）</span><span class="pcount" id="pc6-6"></span><div class="exline"><span class="exen">Good retention means people keep watching.</span><span class="excn">——留存率高说明观众一直看下去。</span></div></li>
+<li id="row6-7"><button class="pbtn" onclick="playPhrase(6,7)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr6-7" onclick="togglePhraseLoop(6,7)">🔁 One · 单句</button> <span class="ph">engagement</span><span class="cn">互动</span><span class="pcount" id="pc6-7"></span><div class="exline"><span class="exen">Comments show real engagement.</span><span class="excn">——评论显示真实互动。</span></div></li>
+<li id="row6-8"><button class="pbtn" onclick="playPhrase(6,8)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr6-8" onclick="togglePhraseLoop(6,8)">🔁 One · 单句</button> <span class="ph">impression</span><span class="cn">曝光量（被看到的次数）</span><span class="pcount" id="pc6-8"></span><div class="exline"><span class="exen">An impression means the post was shown.</span><span class="excn">——曝光量表示帖子被展示了。</span></div></li>
+<li id="row6-9"><button class="pbtn" onclick="playPhrase(6,9)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr6-9" onclick="togglePhraseLoop(6,9)">🔁 One · 单句</button> <span class="ph">algorithm</span><span class="cn">算法</span><span class="pcount" id="pc6-9"></span><div class="exline"><span class="exen">The algorithm pushes strong videos.</span><span class="excn">——算法会推好视频。</span></div></li>
+  </ol>
+</section>
+
+<section class="card">
+  <h2>Section 7 · Comments and Sharing<br><span class="cnt">7. 评论与分享</span></h2>
+  <audio id="a7" controls preload="metadata" data-file="section-7.mp3"></audio>
+  <div class="btns">
+    <button class="loop" onclick="toggleLoop(7, this)">🔁 Repeat · 循环播放: OFF</button>
+  </div>
+  <div class="speedrow"><label>🐢 Speed · 语速 <span id="s7v">1.00×</span></label><input type="range" min="0.5" max="1.5" step="0.05" value="1" oninput="sliderSpeed(7, this)"></div>
+  <div class="counter" id="c7">🔁 Repeated: 0 times · 已重复：0 次</div>
+  <ol>
+<li id="row7-1"><button class="pbtn" onclick="playPhrase(7,1)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr7-1" onclick="togglePhraseLoop(7,1)">🔁 One · 单句</button> <span class="ph">comment</span><span class="cn">评论</span><span class="pcount" id="pc7-1"></span><div class="exline"><span class="exen">Write a true, warm comment.</span><span class="excn">——写一条真实、温暖的评论。</span></div></li>
+<li id="row7-2"><button class="pbtn" onclick="playPhrase(7,2)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr7-2" onclick="togglePhraseLoop(7,2)">🔁 One · 单句</button> <span class="ph">pinned comment</span><span class="cn">置顶评论</span><span class="pcount" id="pc7-2"></span><div class="exline"><span class="exen">The question is the pinned comment.</span><span class="excn">——问题是置顶评论。</span></div></li>
+<li id="row7-3"><button class="pbtn" onclick="playPhrase(7,3)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr7-3" onclick="togglePhraseLoop(7,3)">🔁 One · 单句</button> <span class="ph">reply</span><span class="cn">回复</span><span class="pcount" id="pc7-3"></span><div class="exline"><span class="exen">Reply to the first comments.</span><span class="excn">——回复最早的评论。</span></div></li>
+<li id="row7-4"><button class="pbtn" onclick="playPhrase(7,4)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr7-4" onclick="togglePhraseLoop(7,4)">🔁 One · 单句</button> <span class="ph">share</span><span class="cn">分享；转发</span><span class="pcount" id="pc7-4"></span><div class="exline"><span class="exen">People share useful lists.</span><span class="excn">——人们会分享有用的清单。</span></div></li>
+<li id="row7-5"><button class="pbtn" onclick="playPhrase(7,5)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr7-5" onclick="togglePhraseLoop(7,5)">🔁 One · 单句</button> <span class="ph">save</span><span class="cn">保存；收藏</span><span class="pcount" id="pc7-5"></span><div class="exline"><span class="exen">Save this checklist for winter filming.</span><span class="excn">——收藏这份冬季拍摄清单。</span></div></li>
+<li id="row7-6"><button class="pbtn" onclick="playPhrase(7,6)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr7-6" onclick="togglePhraseLoop(7,6)">🔁 One · 单句</button> <span class="ph">bookmark</span><span class="cn">书签；收藏</span><span class="pcount" id="pc7-6"></span><div class="exline"><span class="exen">Bookmark the page for later.</span><span class="excn">——把页面收藏起来以后看。</span></div></li>
+<li id="row7-7"><button class="pbtn" onclick="playPhrase(7,7)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr7-7" onclick="togglePhraseLoop(7,7)">🔁 One · 单句</button> <span class="ph">verified</span><span class="cn">已认证的</span><span class="pcount" id="pc7-7"></span><div class="exline"><span class="exen">A verified account has a checkmark.</span><span class="excn">——已认证账号有对勾标记。</span></div></li>
+<li id="row7-8"><button class="pbtn" onclick="playPhrase(7,8)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr7-8" onclick="togglePhraseLoop(7,8)">🔁 One · 单句</button> <span class="ph">analytics</span><span class="cn">数据分析</span><span class="pcount" id="pc7-8"></span><div class="exline"><span class="exen">Analytics show which Shorts work.</span><span class="excn">——数据分析显示哪些 Short 有效。</span></div></li>
+<li id="row7-9"><button class="pbtn" onclick="playPhrase(7,9)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr7-9" onclick="togglePhraseLoop(7,9)">🔁 One · 单句</button> <span class="ph">A/B test</span><span class="cn">A/B 测试（对比两个版本）</span><span class="pcount" id="pc7-9"></span><div class="exline"><span class="exen">The A/B test compares three thumbnails.</span><span class="excn">——A/B 测试对比三张缩略图。</span></div></li>
+  </ol>
+</section>
+
+<section class="card">
+  <h2>Section 8 · Money and Safety<br><span class="cnt">8. 收入与安全</span></h2>
+  <audio id="a8" controls preload="metadata" data-file="section-8.mp3"></audio>
+  <div class="btns">
+    <button class="loop" onclick="toggleLoop(8, this)">🔁 Repeat · 循环播放: OFF</button>
+  </div>
+  <div class="speedrow"><label>🐢 Speed · 语速 <span id="s8v">1.00×</span></label><input type="range" min="0.5" max="1.5" step="0.05" value="1" oninput="sliderSpeed(8, this)"></div>
+  <div class="counter" id="c8">🔁 Repeated: 0 times · 已重复：0 次</div>
+  <ol>
+<li id="row8-1"><button class="pbtn" onclick="playPhrase(8,1)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr8-1" onclick="togglePhraseLoop(8,1)">🔁 One · 单句</button> <span class="ph">monetization</span><span class="cn">变现；开通收入</span><span class="pcount" id="pc8-1"></span><div class="exline"><span class="exen">Monetization needs subscribers and watch hours.</span><span class="excn">——变现需要订阅者和观看时长。</span></div></li>
+<li id="row8-2"><button class="pbtn" onclick="playPhrase(8,2)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr8-2" onclick="togglePhraseLoop(8,2)">🔁 One · 单句</button> <span class="ph">creator</span><span class="cn">创作者</span><span class="pcount" id="pc8-2"></span><div class="exline"><span class="exen">Ted is a Toronto creator.</span><span class="excn">——Ted 是多伦多创作者。</span></div></li>
+<li id="row8-3"><button class="pbtn" onclick="playPhrase(8,3)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr8-3" onclick="togglePhraseLoop(8,3)">🔁 One · 单句</button> <span class="ph">channel</span><span class="cn">频道</span><span class="pcount" id="pc8-3"></span><div class="exline"><span class="exen">Jerry in Toronto is the channel.</span><span class="excn">——Jerry in Toronto 是频道名。</span></div></li>
+<li id="row8-4"><button class="pbtn" onclick="playPhrase(8,4)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr8-4" onclick="togglePhraseLoop(8,4)">🔁 One · 单句</button> <span class="ph">public</span><span class="cn">公开的</span><span class="pcount" id="pc8-4"></span><div class="exline"><span class="exen">The video is public now.</span><span class="excn">——视频现在是公开的。</span></div></li>
+<li id="row8-5"><button class="pbtn" onclick="playPhrase(8,5)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr8-5" onclick="togglePhraseLoop(8,5)">🔁 One · 单句</button> <span class="ph">private</span><span class="cn">私人的；不公开的</span><span class="pcount" id="pc8-5"></span><div class="exline"><span class="exen">Keep the private copy private.</span><span class="excn">——私人副本保持不公开。</span></div></li>
+<li id="row8-6"><button class="pbtn" onclick="playPhrase(8,6)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr8-6" onclick="togglePhraseLoop(8,6)">🔁 One · 单句</button> <span class="ph">spam</span><span class="cn">垃圾内容；刷屏</span><span class="pcount" id="pc8-6"></span><div class="exline"><span class="exen">No spam comments, please.</span><span class="excn">——请不要发垃圾评论。</span></div></li>
+<li id="row8-7"><button class="pbtn" onclick="playPhrase(8,7)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr8-7" onclick="togglePhraseLoop(8,7)">🔁 One · 单句</button> <span class="ph">clickbait</span><span class="cn">标题党；骗点击</span><span class="pcount" id="pc8-7"></span><div class="exline"><span class="exen">Honest titles beat clickbait.</span><span class="excn">——诚实标题胜过标题党。</span></div></li>
+<li id="row8-8"><button class="pbtn" onclick="playPhrase(8,8)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr8-8" onclick="togglePhraseLoop(8,8)">🔁 One · 单句</button> <span class="ph">quality gate</span><span class="cn">质量门槛（只发好视频）</span><span class="pcount" id="pc8-8"></span><div class="exline"><span class="exen">Weak clips fail the quality gate.</span><span class="excn">——弱片段过不了质量门槛。</span></div></li>
+<li id="row8-9"><button class="pbtn" onclick="playPhrase(8,9)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr8-9" onclick="togglePhraseLoop(8,9)">🔁 One · 单句</button> <span class="ph">achievement</span><span class="cn">成就；成果</span><span class="pcount" id="pc8-9"></span><div class="exline"><span class="exen">Ted likes to see every day&#x27;s achievement.</span><span class="excn">——Ted 喜欢每天看到成果。</span></div></li>
+  </ol>
+</section>
+
+<footer>Video Making Vocabulary · 做视频词汇 · 72 words · 8 sections</footer>
+<script>
+var loops = {};
+var counts = {};
+function toggleLoop(i, btn) {
+  var a = document.getElementById('a' + i);
+  loops[i] = !loops[i];
+  btn.classList.toggle('on', loops[i]);
+  btn.textContent = loops[i] ? '🔁 Repeat · 循环播放: ON' : '🔁 Repeat · 循环播放: OFF';
+  if (loops[i] && a.paused) { pa.pause(); a.play(); }
+}
+document.querySelectorAll('audio').forEach(function(a) {
+  a.addEventListener('ended', function() {
+    var i = a.id.slice(1);
+    if (loops[i]) {
+      counts[i] = (counts[i] || 0) + 1;
+      var n = counts[i];
+      document.getElementById('c' + i).textContent = '🔁 Repeated: ' + n + (n == 1 ? ' time' : ' times') + ' · 已重复：' + n + ' 次';
+      a.currentTime = 0;
+      a.play();
+    }
+  });
+  a.addEventListener('play', function() { pa.pause(); });
+});
+function sliderSpeed(i, el) {
+  var a = document.getElementById('a' + i);
+  var s = parseFloat(el.value);
+  a.playbackRate = s;
+  speeds[i] = s;
+  document.getElementById('s' + i + 'v').textContent = s.toFixed(2) + '×';
+  if (pa.dataset.sec == i && !pa.paused) pa.playbackRate = s;
+}
+/* ---- one-sentence focus (single-sentence repeat) ---- */
+var pa = new Audio();
+pa.preload = 'auto';
+var speeds = {};
+var focusKey = null;
+var focusCount = {};
+function phraseSrc(i, j) { return 's' + i + '-p' + j + '.mp3'; }
+function markFocus(k) {
+  document.querySelectorAll('li.focus').forEach(function(li) { li.classList.remove('focus'); });
+  document.querySelectorAll('button.rpt.on').forEach(function(b) { b.classList.remove('on'); b.textContent = '🔁 One · 单句'; });
+  if (k) {
+    var row = document.getElementById('row' + k);
+    if (row) row.classList.add('focus');
+    if (focusKey == k) {
+      var btn = document.getElementById('pr' + k);
+      if (btn) { btn.classList.add('on'); btn.textContent = '🔁 One · 单句: ON'; }
+    }
+  }
+}
+function playPhrase(i, j) {
+  document.querySelectorAll('audio').forEach(function(a) { a.pause(); });
+  var k = i + '-' + j;
+  if (pa.dataset.k != k) { pa.src = phraseSrc(i, j); pa.dataset.k = k; pa.dataset.sec = i; }
+  pa.playbackRate = speeds[i] || 1;
+  pa.currentTime = 0;
+  pa.play();
+  markFocus(k);
+}
+function togglePhraseLoop(i, j) {
+  var k = i + '-' + j;
+  if (focusKey == k) {
+    focusKey = null;
+    pa.pause();
+    markFocus(null);
+  } else {
+    focusKey = k;
+    playPhrase(i, j);
+  }
+}
+pa.addEventListener('ended', function() {
+  var k = pa.dataset.k;
+  if (focusKey && focusKey == k) {
+    focusCount[k] = (focusCount[k] || 0) + 1;
+    var n = focusCount[k];
+    var el = document.getElementById('pc' + k);
+    if (el) el.textContent = '🔁 ×' + n + ' · 已重复 ' + n + ' 次';
+    pa.currentTime = 0;
+    pa.play();
+  }
+});
+
+/* GitHub connector cannot push binary MP3; .mp3 files here hold base64 text, decoded to real audio in browser. */
+var blobCache={};
+function audioUrl(file){
+  if(blobCache[file]) return Promise.resolve(blobCache[file]);
+  return fetch(file).then(function(r){return r.text();}).then(function(t){
+    var bin=atob(t.replace(/\s/g,'')); var bytes=new Uint8Array(bin.length);
+    for(var i=0;i<bin.length;i++) bytes[i]=bin.charCodeAt(i);
+    var url=URL.createObjectURL(new Blob([bytes],{type:'audio/mpeg'}));
+    blobCache[file]=url; return url;
+  });
+}
+document.querySelectorAll('audio[data-file]').forEach(function(a){
+  audioUrl(a.dataset.file).then(function(u){a.src=u;});
+});
+var origPlayPhrase=playPhrase;
+playPhrase=function(i,j){
+  document.querySelectorAll('audio').forEach(function(a){a.pause();});
+  var k=i+'-'+j;
+  audioUrl(phraseSrc(i,j)).then(function(u){
+    if(pa.dataset.k!=k){pa.src=u;pa.dataset.k=k;pa.dataset.sec=i;}
+    pa.playbackRate=speeds[i]||1; pa.currentTime=0; pa.play(); markFocus(k);
+  });
+};
+</script>
+</body></html>
