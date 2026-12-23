@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Understand, Don't Use — Listening · 只看懂，不使用</title>
+<style>
+body { font-family: "Noto Sans CJK SC", sans-serif; background:#f4f7fb; color:#1a1a1a; margin:0; padding:18px; }
+header { max-width: 860px; margin: 0 auto 18px; text-align:center; }
+header h1 { color:#14467c; font-size: 30px; margin: 8px 0 4px; }
+header p { color:#444; font-size: 17px; line-height:1.6; margin: 4px 0; }
+.card { background:#fff; border-radius:14px; box-shadow:0 2px 10px rgba(0,0,0,.08); max-width:860px; margin:0 auto 20px; padding:20px 22px; }
+.card h2 { color:#14467c; font-size:22px; margin:0 0 12px; line-height:1.4; }
+.card h2 .cnt { color:#333; font-size:19px; }
+audio { width:100%; height:52px; }
+.btns { display:flex; gap:10px; flex-wrap:wrap; margin:14px 0 6px; }
+button { font-size:17px; padding:12px 16px; border-radius:10px; border:2px solid #14467c; background:#fff; color:#14467c; cursor:pointer; }
+button.on { background:#14467c; color:#fff; }
+button.loop.on { background:#c0392b; border-color:#c0392b; color:#fff; }
+.counter { font-size:17px; font-weight:bold; color:#c0392b; margin:4px 0 2px; }
+.speedrow { display:flex; align-items:center; gap:14px; margin:10px 0 2px; }
+.speedrow label { font-size:16.5px; font-weight:bold; color:#14467c; white-space:nowrap; }
+.speedrow input[type=range] { flex:1; height:38px; accent-color:#14467c; cursor:pointer; }
+ol { margin:10px 0 4px; padding-left:26px; }
+li { font-size:16.5px; margin:7px 0; line-height:1.5; padding:4px 6px; border-radius:8px; }
+li .ph { font-weight:bold; color:#14467c; margin-right:10px; }
+li .cn { color:#444; }
+li .exline { margin:3px 0 1px 6px; font-size:15.5px; line-height:1.55; }
+li .exline .exen { color:#20548f; }
+li .exline .excn { color:#777; margin-left:8px; }
+li.focus { background:#fdeeda; outline:2px solid #e67e22; }
+.pbtn { font-size:14.5px; padding:6px 10px; border-radius:8px; border:2px solid #14467c; background:#fff; color:#14467c; cursor:pointer; margin-right:4px; vertical-align:middle; }
+.pbtn.rpt.on { background:#c0392b; border-color:#c0392b; color:#fff; }
+.pcount { color:#c0392b; font-weight:bold; font-size:14.5px; margin-left:6px; }
+footer { text-align:center; color:#777; font-size:14px; margin: 8px 0 20px; }
+
+.warning{background:#fff3cd;border:2px solid #d9a400;border-radius:14px;max-width:860px;margin:0 auto 20px;padding:16px 20px;font-size:17px;line-height:1.6}
+</style></head><body>
+<header>
+<h1>🎧 Understand, Don’t Use</h1>
+<p><b>Listening Practice · 只看懂，不使用：英语粗话小册子</b></p>
+<p>Tap ▶ to listen. 跟着读，出声读。<br>Tap the circle key <b>🔁 Repeat</b> and the section plays again and again.<br>点一下 🔁 循环播放，这一节就会一遍一遍地放。</p>
+<p>Tap <b>▶</b> beside one sentence to hear only that sentence.<br>Tap <b>🔁 One · 单句</b> and that one sentence repeats again and again.<br>点句子旁边的 <b>🔁 单句</b>，这一句就会反复播放。</p>
+</header>
+<div class="warning"><b>Important:</b> This book is only to help you understand movies, X posts, and people around you. Please do not use these sentences. They can start a fight, hurt your X account, and make people think badly of you.<br><b>重要：</b>这本书只帮助你看懂电影、X 帖子和身边人的话。请不要使用这些句子。它们可能引起争吵，也会伤害你的 X 账号。</div>
+
+
+<section class="card">
+  <h2>Section 1 · How to Read This Book<br><span class="cnt">1. 怎样读这本书</span></h2>
+  <audio id="a1" controls preload="metadata" data-file="section-1.mp3"></audio>
+  <div class="btns"><button class="loop" onclick="toggleLoop(1, this)">🔁 Repeat · 循环播放: OFF</button></div>
+  <div class="speedrow"><label>🐢 Speed · 语速 <span id="s1v">1.00×</span></label><input type="range" min="0.5" max="1.5" step="0.05" value="1" oninput="sliderSpeed(1, this)"></div>
+  <div class="counter" id="c1">🔁 Repeated: 0 times · 已重复：0 次</div>
+  <ol>
+<li id="row1-1"><button class="pbtn" onclick="playPhrase(1,1)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr1-1" onclick="togglePhraseLoop(1,1)">🔁 One · 单句</button> <span class="ph">Level 1</span><span class="cn">轻微粗鲁，不礼貌。</span><span class="pcount" id="pc1-1"></span><div class="exline"><span class="exen">Mild. Many adults say it, but not polite.</span><span class="excn">——轻微粗鲁，不礼貌。</span></div></li>
+<li id="row1-2"><button class="pbtn" onclick="playPhrase(1,2)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr1-2" onclick="togglePhraseLoop(1,2)">🔁 One · 单句</button> <span class="ph">Level 2</span><span class="cn">粗鲁。不要对陌生人、孩子或工作中说。</span><span class="pcount" id="pc1-2"></span><div class="exline"><span class="exen">Rude. Do not say it to strangers, children, or at work.</span><span class="excn">——粗鲁。不要对陌生人、孩子或工作中说。</span></div></li>
+<li id="row1-3"><button class="pbtn" onclick="playPhrase(1,3)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr1-3" onclick="togglePhraseLoop(1,3)">🔁 One · 单句</button> <span class="ph">Level 3</span><span class="cn">很强的侮辱。</span><span class="pcount" id="pc1-3"></span><div class="exline"><span class="exen">Strong insult.</span><span class="excn">——很强的侮辱。</span></div></li>
+<li id="row1-4"><button class="pbtn" onclick="playPhrase(1,4)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr1-4" onclick="togglePhraseLoop(1,4)">🔁 One · 单句</button> <span class="ph">Level 4</span><span class="cn">非常强的侮辱，可能引起打架。</span><span class="pcount" id="pc1-4"></span><div class="exline"><span class="exen">Very strong insult. It can start a fight.</span><span class="excn">——非常强的侮辱，可能引起打架。</span></div></li>
+<li id="row1-5"><button class="pbtn" onclick="playPhrase(1,5)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr1-5" onclick="togglePhraseLoop(1,5)">🔁 One · 单句</button> <span class="ph">Level 5</span><span class="cn">极端粗鲁或带仇恨。永远不要用。</span><span class="pcount" id="pc1-5"></span><div class="exline"><span class="exen">Extremely rude or hateful. Never use it.</span><span class="excn">——极端粗鲁或带仇恨。永远不要用。</span></div></li>
+  </ol>
+</section>
+
+<section class="card">
+  <h2>Section 2 · The Five Sentences You Saw<br><span class="cnt">2. 你看到的五句话</span></h2>
+  <audio id="a2" controls preload="metadata" data-file="section-2.mp3"></audio>
+  <div class="btns"><button class="loop" onclick="toggleLoop(2, this)">🔁 Repeat · 循环播放: OFF</button></div>
+  <div class="speedrow"><label>🐢 Speed · 语速 <span id="s2v">1.00×</span></label><input type="range" min="0.5" max="1.5" step="0.05" value="1" oninput="sliderSpeed(2, this)"></div>
+  <div class="counter" id="c2">🔁 Repeated: 0 times · 已重复：0 次</div>
+  <ol>
+<li id="row2-1"><button class="pbtn" onclick="playPhrase(2,1)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr2-1" onclick="togglePhraseLoop(2,1)">🔁 One · 单句</button> <span class="ph">You’re a fucking nobody.</span><span class="cn">你他妈什么都不是／你算个屁。</span><span class="pcount" id="pc2-1"></span><div class="exline"><span class="exen">Safe reply: Please don’t speak to me like that. I’m leaving.</span><span class="excn">——安全回答：请不要这样对我说话。我要离开。粗鲁程度 4。</span></div></li>
+<li id="row2-2"><button class="pbtn" onclick="playPhrase(2,2)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr2-2" onclick="togglePhraseLoop(2,2)">🔁 One · 单句</button> <span class="ph">Old bastard.</span><span class="cn">老混蛋／老逼登。</span><span class="pcount" id="pc2-2"></span><div class="exline"><span class="exen">Safe reply: Say nothing and walk away.</span><span class="excn">——安全回答：什么都不说，离开。粗鲁程度 4。</span></div></li>
+<li id="row2-3"><button class="pbtn" onclick="playPhrase(2,3)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr2-3" onclick="togglePhraseLoop(2,3)">🔁 One · 单句</button> <span class="ph">Are you fucking crazy?</span><span class="cn">你他妈疯了吗？</span><span class="pcount" id="pc2-3"></span><div class="exline"><span class="exen">It means: That makes no sense to me.</span><span class="excn">——意思是：这在我看来完全没道理。粗鲁程度 3–4。</span></div></li>
+<li id="row2-4"><button class="pbtn" onclick="playPhrase(2,4)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr2-4" onclick="togglePhraseLoop(2,4)">🔁 One · 单句</button> <span class="ph">I gave you fucking face.</span><span class="cn">我他妈已经给你脸了。</span><span class="pcount" id="pc2-4"></span><div class="exline"><span class="exen">Natural English: I was being nice to you. Don’t push me.</span><span class="excn">——自然英语：我已经对你客气了。不要逼我。粗鲁程度 3。</span></div></li>
+<li id="row2-5"><button class="pbtn" onclick="playPhrase(2,5)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr2-5" onclick="togglePhraseLoop(2,5)">🔁 One · 单句</button> <span class="ph">Did you eat shit? Your mouth stinks.</span><span class="cn">你吃屎了吗？你的嘴真臭。</span><span class="pcount" id="pc2-5"></span><div class="exline"><span class="exen">Safe reply: I’m not going to argue. Goodbye.</span><span class="excn">——安全回答：我不会争吵。再见。粗鲁程度 4。</span></div></li>
+  </ol>
+</section>
+
+<section class="card">
+  <h2>Section 3 · Common Swear Words<br><span class="cnt">3. 常见粗话词</span></h2>
+  <audio id="a3" controls preload="metadata" data-file="section-3.mp3"></audio>
+  <div class="btns"><button class="loop" onclick="toggleLoop(3, this)">🔁 Repeat · 循环播放: OFF</button></div>
+  <div class="speedrow"><label>🐢 Speed · 语速 <span id="s3v">1.00×</span></label><input type="range" min="0.5" max="1.5" step="0.05" value="1" oninput="sliderSpeed(3, this)"></div>
+  <div class="counter" id="c3">🔁 Repeated: 0 times · 已重复：0 次</div>
+  <ol>
+<li id="row3-1"><button class="pbtn" onclick="playPhrase(3,1)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr3-1" onclick="togglePhraseLoop(3,1)">🔁 One · 单句</button> <span class="ph">damn</span><span class="cn">该死；真他妈</span><span class="pcount" id="pc3-1"></span><div class="exline"><span class="exen">anger or surprise; also “very”</span><span class="excn">——粗鲁程度 1–2。只看懂，不使用。</span></div></li>
+<li id="row3-2"><button class="pbtn" onclick="playPhrase(3,2)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr3-2" onclick="togglePhraseLoop(3,2)">🔁 One · 单句</button> <span class="ph">hell</span><span class="cn">见鬼；地狱</span><span class="pcount" id="pc3-2"></span><div class="exline"><span class="exen">anger, surprise, or a bad place</span><span class="excn">——粗鲁程度 1–2。只看懂，不使用。</span></div></li>
+<li id="row3-3"><button class="pbtn" onclick="playPhrase(3,3)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr3-3" onclick="togglePhraseLoop(3,3)">🔁 One · 单句</button> <span class="ph">crap</span><span class="cn">垃圾；胡说；屎</span><span class="pcount" id="pc3-3"></span><div class="exline"><span class="exen">bad quality; nonsense; feces</span><span class="excn">——粗鲁程度 1–2。只看懂，不使用。</span></div></li>
+<li id="row3-4"><button class="pbtn" onclick="playPhrase(3,4)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr3-4" onclick="togglePhraseLoop(3,4)">🔁 One · 单句</button> <span class="ph">shit</span><span class="cn">屎；糟糕的事；麻烦</span><span class="pcount" id="pc3-4"></span><div class="exline"><span class="exen">feces; bad thing; trouble</span><span class="excn">——粗鲁程度 2–3。只看懂，不使用。</span></div></li>
+<li id="row3-5"><button class="pbtn" onclick="playPhrase(3,5)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr3-5" onclick="togglePhraseLoop(3,5)">🔁 One · 单句</button> <span class="ph">bullshit</span><span class="cn">胡扯；谎话</span><span class="pcount" id="pc3-5"></span><div class="exline"><span class="exen">lies or nonsense</span><span class="excn">——粗鲁程度 3。只看懂，不使用。</span></div></li>
+<li id="row3-6"><button class="pbtn" onclick="playPhrase(3,6)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr3-6" onclick="togglePhraseLoop(3,6)">🔁 One · 单句</button> <span class="ph">fuck / fucking</span><span class="cn">他妈的；非常</span><span class="pcount" id="pc3-6"></span><div class="exline"><span class="exen">very strong anger or emphasis</span><span class="excn">——粗鲁程度 3–4。只看懂，不使用。</span></div></li>
+<li id="row3-7"><button class="pbtn" onclick="playPhrase(3,7)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr3-7" onclick="togglePhraseLoop(3,7)">🔁 One · 单句</button> <span class="ph">bastard</span><span class="cn">混蛋</span><span class="pcount" id="pc3-7"></span><div class="exline"><span class="exen">bad or cruel man</span><span class="excn">——粗鲁程度 3–4。只看懂，不使用。</span></div></li>
+<li id="row3-8"><button class="pbtn" onclick="playPhrase(3,8)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr3-8" onclick="togglePhraseLoop(3,8)">🔁 One · 单句</button> <span class="ph">bitch</span><span class="cn">贱人；母狗（侮辱）</span><span class="pcount" id="pc3-8"></span><div class="exline"><span class="exen">very rude insult, often against a woman</span><span class="excn">——粗鲁程度 4。只看懂，不使用。</span></div></li>
+<li id="row3-9"><button class="pbtn" onclick="playPhrase(3,9)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr3-9" onclick="togglePhraseLoop(3,9)">🔁 One · 单句</button> <span class="ph">asshole</span><span class="cn">混蛋；讨厌鬼</span><span class="pcount" id="pc3-9"></span><div class="exline"><span class="exen">very unpleasant person</span><span class="excn">——粗鲁程度 4。只看懂，不使用。</span></div></li>
+<li id="row3-10"><button class="pbtn" onclick="playPhrase(3,10)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr3-10" onclick="togglePhraseLoop(3,10)">🔁 One · 单句</button> <span class="ph">son of a bitch</span><span class="cn">狗娘养的；哎呀</span><span class="pcount" id="pc3-10"></span><div class="exline"><span class="exen">strong insult; sometimes surprise</span><span class="excn">——粗鲁程度 4。只看懂，不使用。</span></div></li>
+<li id="row3-11"><button class="pbtn" onclick="playPhrase(3,11)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr3-11" onclick="togglePhraseLoop(3,11)">🔁 One · 单句</button> <span class="ph">motherfucker</span><span class="cn">极强侮辱，类似“他妈的混蛋”</span><span class="pcount" id="pc3-11"></span><div class="exline"><span class="exen">extremely strong insult</span><span class="excn">——粗鲁程度 5。只看懂，不使用。</span></div></li>
+<li id="row3-12"><button class="pbtn" onclick="playPhrase(3,12)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr3-12" onclick="togglePhraseLoop(3,12)">🔁 One · 单句</button> <span class="ph">jerk</span><span class="cn">讨厌的家伙</span><span class="pcount" id="pc3-12"></span><div class="exline"><span class="exen">unpleasant, selfish person</span><span class="excn">——粗鲁程度 2。只看懂，不使用。</span></div></li>
+<li id="row3-13"><button class="pbtn" onclick="playPhrase(3,13)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr3-13" onclick="togglePhraseLoop(3,13)">🔁 One · 单句</button> <span class="ph">loser</span><span class="cn">失败者；没用的人</span><span class="pcount" id="pc3-13"></span><div class="exline"><span class="exen">person the speaker looks down on</span><span class="excn">——粗鲁程度 2–3。只看懂，不使用。</span></div></li>
+<li id="row3-14"><button class="pbtn" onclick="playPhrase(3,14)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr3-14" onclick="togglePhraseLoop(3,14)">🔁 One · 单句</button> <span class="ph">idiot / moron</span><span class="cn">傻瓜；白痴</span><span class="pcount" id="pc3-14"></span><div class="exline"><span class="exen">stupid person</span><span class="excn">——粗鲁程度 2–3。只看懂，不使用。</span></div></li>
+<li id="row3-15"><button class="pbtn" onclick="playPhrase(3,15)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr3-15" onclick="togglePhraseLoop(3,15)">🔁 One · 单句</button> <span class="ph">creep</span><span class="cn">令人不舒服的人；变态感的人</span><span class="pcount" id="pc3-15"></span><div class="exline"><span class="exen">strange or frightening person</span><span class="excn">——粗鲁程度 2–3。只看懂，不使用。</span></div></li>
+  </ol>
+</section>
+
+<section class="card">
+  <h2>Section 4 · Sentences You May Hear<br><span class="cnt">4. 你可能听到的话</span></h2>
+  <audio id="a4" controls preload="metadata" data-file="section-4.mp3"></audio>
+  <div class="btns"><button class="loop" onclick="toggleLoop(4, this)">🔁 Repeat · 循环播放: OFF</button></div>
+  <div class="speedrow"><label>🐢 Speed · 语速 <span id="s4v">1.00×</span></label><input type="range" min="0.5" max="1.5" step="0.05" value="1" oninput="sliderSpeed(4, this)"></div>
+  <div class="counter" id="c4">🔁 Repeated: 0 times · 已重复：0 次</div>
+  <ol>
+<li id="row4-1"><button class="pbtn" onclick="playPhrase(4,1)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr4-1" onclick="togglePhraseLoop(4,1)">🔁 One · 单句</button> <span class="ph">Shut up!</span><span class="cn">闭嘴！</span><span class="pcount" id="pc4-1"></span><div class="exline"><span class="exen">Stop talking, said rudely.</span><span class="excn">——粗鲁程度 2–3。只看懂，不使用。</span></div></li>
+<li id="row4-2"><button class="pbtn" onclick="playPhrase(4,2)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr4-2" onclick="togglePhraseLoop(4,2)">🔁 One · 单句</button> <span class="ph">Get lost!</span><span class="cn">滚开！</span><span class="pcount" id="pc4-2"></span><div class="exline"><span class="exen">Go away.</span><span class="excn">——粗鲁程度 3。只看懂，不使用。</span></div></li>
+<li id="row4-3"><button class="pbtn" onclick="playPhrase(4,3)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr4-3" onclick="togglePhraseLoop(4,3)">🔁 One · 单句</button> <span class="ph">Piss off!</span><span class="cn">滚！</span><span class="pcount" id="pc4-3"></span><div class="exline"><span class="exen">Go away, very rudely.</span><span class="excn">——粗鲁程度 4。只看懂，不使用。</span></div></li>
+<li id="row4-4"><button class="pbtn" onclick="playPhrase(4,4)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr4-4" onclick="togglePhraseLoop(4,4)">🔁 One · 单句</button> <span class="ph">Fuck off!</span><span class="cn">他妈滚开！</span><span class="pcount" id="pc4-4"></span><div class="exline"><span class="exen">Go away, extremely rudely.</span><span class="excn">——粗鲁程度 5。只看懂，不使用。</span></div></li>
+<li id="row4-5"><button class="pbtn" onclick="playPhrase(4,5)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr4-5" onclick="togglePhraseLoop(4,5)">🔁 One · 单句</button> <span class="ph">Screw you!</span><span class="cn">去你的！</span><span class="pcount" id="pc4-5"></span><div class="exline"><span class="exen">I am angry at you; I reject you.</span><span class="excn">——粗鲁程度 3。只看懂，不使用。</span></div></li>
+<li id="row4-6"><button class="pbtn" onclick="playPhrase(4,6)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr4-6" onclick="togglePhraseLoop(4,6)">🔁 One · 单句</button> <span class="ph">Kiss my ass!</span><span class="cn">想都别想；滚蛋。</span><span class="pcount" id="pc4-6"></span><div class="exline"><span class="exen">I refuse; I do not respect your order.</span><span class="excn">——粗鲁程度 4。只看懂，不使用。</span></div></li>
+<li id="row4-7"><button class="pbtn" onclick="playPhrase(4,7)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr4-7" onclick="togglePhraseLoop(4,7)">🔁 One · 单句</button> <span class="ph">None of your damn business.</span><span class="cn">不关你的事。</span><span class="pcount" id="pc4-7"></span><div class="exline"><span class="exen">Do not ask about my private matters.</span><span class="excn">——粗鲁程度 2–3。只看懂，不使用。</span></div></li>
+<li id="row4-8"><button class="pbtn" onclick="playPhrase(4,8)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr4-8" onclick="togglePhraseLoop(4,8)">🔁 One · 单句</button> <span class="ph">What the hell?</span><span class="cn">搞什么？</span><span class="pcount" id="pc4-8"></span><div class="exline"><span class="exen">What is happening? I am surprised or angry.</span><span class="excn">——粗鲁程度 2。只看懂，不使用。</span></div></li>
+<li id="row4-9"><button class="pbtn" onclick="playPhrase(4,9)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr4-9" onclick="togglePhraseLoop(4,9)">🔁 One · 单句</button> <span class="ph">What the fuck?</span><span class="cn">他妈搞什么？</span><span class="pcount" id="pc4-9"></span><div class="exline"><span class="exen">Same idea, much stronger.</span><span class="excn">——粗鲁程度 4。只看懂，不使用。</span></div></li>
+<li id="row4-10"><button class="pbtn" onclick="playPhrase(4,10)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr4-10" onclick="togglePhraseLoop(4,10)">🔁 One · 单句</button> <span class="ph">Holy shit!</span><span class="cn">我的天！</span><span class="pcount" id="pc4-10"></span><div class="exline"><span class="exen">Strong surprise.</span><span class="excn">——粗鲁程度 3。只看懂，不使用。</span></div></li>
+<li id="row4-11"><button class="pbtn" onclick="playPhrase(4,11)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr4-11" onclick="togglePhraseLoop(4,11)">🔁 One · 单句</button> <span class="ph">Damn it!</span><span class="cn">该死！</span><span class="pcount" id="pc4-11"></span><div class="exline"><span class="exen">Anger at a mistake or bad result.</span><span class="excn">——粗鲁程度 2。只看懂，不使用。</span></div></li>
+<li id="row4-12"><button class="pbtn" onclick="playPhrase(4,12)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr4-12" onclick="togglePhraseLoop(4,12)">🔁 One · 单句</button> <span class="ph">Fuck it.</span><span class="cn">算了，不管了。</span><span class="pcount" id="pc4-12"></span><div class="exline"><span class="exen">I give up; I stop caring.</span><span class="excn">——粗鲁程度 4。只看懂，不使用。</span></div></li>
+<li id="row4-13"><button class="pbtn" onclick="playPhrase(4,13)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr4-13" onclick="togglePhraseLoop(4,13)">🔁 One · 单句</button> <span class="ph">That sucks.</span><span class="cn">那太糟了。</span><span class="pcount" id="pc4-13"></span><div class="exline"><span class="exen">That is bad or disappointing.</span><span class="excn">——粗鲁程度 1–2。只看懂，不使用。</span></div></li>
+<li id="row4-14"><button class="pbtn" onclick="playPhrase(4,14)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr4-14" onclick="togglePhraseLoop(4,14)">🔁 One · 单句</button> <span class="ph">I’m pissed off.</span><span class="cn">我很生气。</span><span class="pcount" id="pc4-14"></span><div class="exline"><span class="exen">In Canada and the US: I am angry.</span><span class="excn">——粗鲁程度 2–3。只看懂，不使用。</span></div></li>
+<li id="row4-15"><button class="pbtn" onclick="playPhrase(4,15)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr4-15" onclick="togglePhraseLoop(4,15)">🔁 One · 单句</button> <span class="ph">You screwed up.</span><span class="cn">你搞砸了。</span><span class="pcount" id="pc4-15"></span><div class="exline"><span class="exen">You made a mistake.</span><span class="excn">——粗鲁程度 2。只看懂，不使用。</span></div></li>
+<li id="row4-16"><button class="pbtn" onclick="playPhrase(4,16)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr4-16" onclick="togglePhraseLoop(4,16)">🔁 One · 单句</button> <span class="ph">It’s fucked up.</span><span class="cn">全搞砸了；很不对劲。</span><span class="pcount" id="pc4-16"></span><div class="exline"><span class="exen">It is badly broken or very wrong.</span><span class="excn">——粗鲁程度 4。只看懂，不使用。</span></div></li>
+  </ol>
+</section>
+
+<section class="card">
+  <h2>Section 5 · Three Useful Patterns<br><span class="cnt">5. 三个常见用法</span></h2>
+  <audio id="a5" controls preload="metadata" data-file="section-5.mp3"></audio>
+  <div class="btns"><button class="loop" onclick="toggleLoop(5, this)">🔁 Repeat · 循环播放: OFF</button></div>
+  <div class="speedrow"><label>🐢 Speed · 语速 <span id="s5v">1.00×</span></label><input type="range" min="0.5" max="1.5" step="0.05" value="1" oninput="sliderSpeed(5, this)"></div>
+  <div class="counter" id="c5">🔁 Repeated: 0 times · 已重复：0 次</div>
+  <ol>
+<li id="row5-1"><button class="pbtn" onclick="playPhrase(5,1)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr5-1" onclick="togglePhraseLoop(5,1)">🔁 One · 单句</button> <span class="ph">Fucking often means very</span><span class="cn">“Fucking” 常常表示“非常”</span><span class="pcount" id="pc5-1"></span><div class="exline"><span class="exen">It’s fucking cold means it is very cold, said rudely.</span><span class="excn">——意思是天气非常冷，但说法粗鲁。</span></div></li>
+<li id="row5-2"><button class="pbtn" onclick="playPhrase(5,2)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr5-2" onclick="togglePhraseLoop(5,2)">🔁 One · 单句</button> <span class="ph">Shit has many jobs</span><span class="cn">“Shit” 有很多用法</span><span class="pcount" id="pc5-2"></span><div class="exline"><span class="exen">I don’t give a shit means I do not care at all.</span><span class="excn">——意思是完全不在乎。</span></div></li>
+<li id="row5-3"><button class="pbtn" onclick="playPhrase(5,3)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr5-3" onclick="togglePhraseLoop(5,3)">🔁 One · 单句</button> <span class="ph">Damn can be an adjective</span><span class="cn">“Damn” 可以是形容词</span><span class="pcount" id="pc5-3"></span><div class="exline"><span class="exen">The damn bus is late shows anger at the bus.</span><span class="excn">——表示对公交车生气。</span></div></li>
+  </ol>
+</section>
+
+<section class="card">
+  <h2>Section 6 · Internet Short Forms<br><span class="cnt">6. 网上缩写</span></h2>
+  <audio id="a6" controls preload="metadata" data-file="section-6.mp3"></audio>
+  <div class="btns"><button class="loop" onclick="toggleLoop(6, this)">🔁 Repeat · 循环播放: OFF</button></div>
+  <div class="speedrow"><label>🐢 Speed · 语速 <span id="s6v">1.00×</span></label><input type="range" min="0.5" max="1.5" step="0.05" value="1" oninput="sliderSpeed(6, this)"></div>
+  <div class="counter" id="c6">🔁 Repeated: 0 times · 已重复：0 次</div>
+  <ol>
+<li id="row6-1"><button class="pbtn" onclick="playPhrase(6,1)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr6-1" onclick="togglePhraseLoop(6,1)">🔁 One · 单句</button> <span class="ph">WTF</span><span class="cn">搞什么？</span><span class="pcount" id="pc6-1"></span><div class="exline"><span class="exen">What the fuck?</span><span class="excn">——不要在 bronte 或 Strange 帖子里使用。</span></div></li>
+<li id="row6-2"><button class="pbtn" onclick="playPhrase(6,2)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr6-2" onclick="togglePhraseLoop(6,2)">🔁 One · 单句</button> <span class="ph">STFU</span><span class="cn">他妈闭嘴。</span><span class="pcount" id="pc6-2"></span><div class="exline"><span class="exen">Shut the fuck up.</span><span class="excn">——不要在 bronte 或 Strange 帖子里使用。</span></div></li>
+<li id="row6-3"><button class="pbtn" onclick="playPhrase(6,3)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr6-3" onclick="togglePhraseLoop(6,3)">🔁 One · 单句</button> <span class="ph">BS</span><span class="cn">胡扯。</span><span class="pcount" id="pc6-3"></span><div class="exline"><span class="exen">Bullshit.</span><span class="excn">——不要在 bronte 或 Strange 帖子里使用。</span></div></li>
+<li id="row6-4"><button class="pbtn" onclick="playPhrase(6,4)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr6-4" onclick="togglePhraseLoop(6,4)">🔁 One · 单句</button> <span class="ph">AF</span><span class="cn">非常。</span><span class="pcount" id="pc6-4"></span><div class="exline"><span class="exen">As fuck = very.</span><span class="excn">——不要在 bronte 或 Strange 帖子里使用。</span></div></li>
+<li id="row6-5"><button class="pbtn" onclick="playPhrase(6,5)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr6-5" onclick="togglePhraseLoop(6,5)">🔁 One · 单句</button> <span class="ph">FFS</span><span class="cn">真是受不了。</span><span class="pcount" id="pc6-5"></span><div class="exline"><span class="exen">For fuck’s sake = I am frustrated.</span><span class="excn">——不要在 bronte 或 Strange 帖子里使用。</span></div></li>
+<li id="row6-6"><button class="pbtn" onclick="playPhrase(6,6)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr6-6" onclick="togglePhraseLoop(6,6)">🔁 One · 单句</button> <span class="ph">OMFG</span><span class="cn">我的天啊（很粗鲁）。</span><span class="pcount" id="pc6-6"></span><div class="exline"><span class="exen">Oh my fucking God.</span><span class="excn">——不要在 bronte 或 Strange 帖子里使用。</span></div></li>
+<li id="row6-7"><button class="pbtn" onclick="playPhrase(6,7)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr6-7" onclick="togglePhraseLoop(6,7)">🔁 One · 单句</button> <span class="ph">SOB</span><span class="cn">狗娘养的。</span><span class="pcount" id="pc6-7"></span><div class="exline"><span class="exen">Son of a bitch.</span><span class="excn">——不要在 bronte 或 Strange 帖子里使用。</span></div></li>
+<li id="row6-8"><button class="pbtn" onclick="playPhrase(6,8)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr6-8" onclick="togglePhraseLoop(6,8)">🔁 One · 单句</button> <span class="ph">POS</span><span class="cn">垃圾东西／垃圾人。</span><span class="pcount" id="pc6-8"></span><div class="exline"><span class="exen">Piece of shit.</span><span class="excn">——不要在 bronte 或 Strange 帖子里使用。</span></div></li>
+<li id="row6-9"><button class="pbtn" onclick="playPhrase(6,9)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr6-9" onclick="togglePhraseLoop(6,9)">🔁 One · 单句</button> <span class="ph">DGAF</span><span class="cn">完全不在乎。</span><span class="pcount" id="pc6-9"></span><div class="exline"><span class="exen">Don’t give a fuck = do not care.</span><span class="excn">——不要在 bronte 或 Strange 帖子里使用。</span></div></li>
+  </ol>
+</section>
+
+<section class="card">
+  <h2>Section 7 · Safe Replies<br><span class="cnt">7. 安全回答</span></h2>
+  <audio id="a7" controls preload="metadata" data-file="section-7.mp3"></audio>
+  <div class="btns"><button class="loop" onclick="toggleLoop(7, this)">🔁 Repeat · 循环播放: OFF</button></div>
+  <div class="speedrow"><label>🐢 Speed · 语速 <span id="s7v">1.00×</span></label><input type="range" min="0.5" max="1.5" step="0.05" value="1" oninput="sliderSpeed(7, this)"></div>
+  <div class="counter" id="c7">🔁 Repeated: 0 times · 已重复：0 次</div>
+  <ol>
+<li id="row7-1"><button class="pbtn" onclick="playPhrase(7,1)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr7-1" onclick="togglePhraseLoop(7,1)">🔁 One · 单句</button> <span class="ph">Please don’t speak to me like that.</span><span class="cn">请不要这样对我说话。</span><span class="pcount" id="pc7-1"></span><div class="exline"><span class="exen">Use this calmly, then walk away.</span><span class="excn">——平静地说，然后离开。</span></div></li>
+<li id="row7-2"><button class="pbtn" onclick="playPhrase(7,2)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr7-2" onclick="togglePhraseLoop(7,2)">🔁 One · 单句</button> <span class="ph">I don’t want trouble. I’m leaving.</span><span class="cn">我不想惹麻烦。我要离开。</span><span class="pcount" id="pc7-2"></span><div class="exline"><span class="exen">Use this calmly, then walk away.</span><span class="excn">——平静地说，然后离开。</span></div></li>
+<li id="row7-3"><button class="pbtn" onclick="playPhrase(7,3)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr7-3" onclick="togglePhraseLoop(7,3)">🔁 One · 单句</button> <span class="ph">Please stop. I need some space.</span><span class="cn">请停下。我需要一点空间。</span><span class="pcount" id="pc7-3"></span><div class="exline"><span class="exen">Use this calmly, then walk away.</span><span class="excn">——平静地说，然后离开。</span></div></li>
+<li id="row7-4"><button class="pbtn" onclick="playPhrase(7,4)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr7-4" onclick="togglePhraseLoop(7,4)">🔁 One · 单句</button> <span class="ph">I’m not going to argue. Goodbye.</span><span class="cn">我不会争吵。再见。</span><span class="pcount" id="pc7-4"></span><div class="exline"><span class="exen">Use this calmly, then walk away.</span><span class="excn">——平静地说，然后离开。</span></div></li>
+<li id="row7-5"><button class="pbtn" onclick="playPhrase(7,5)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr7-5" onclick="togglePhraseLoop(7,5)">🔁 One · 单句</button> <span class="ph">Please help me. This person is threatening me.</span><span class="cn">请帮我。这个人在威胁我。</span><span class="pcount" id="pc7-5"></span><div class="exline"><span class="exen">Go to a safe public place and call 911 in Canada.</span><span class="excn">——去安全的公共场所，在加拿大打 911。</span></div></li>
+  </ol>
+</section>
+
+<section class="card">
+  <h2>Section 8 · Polite Words for the Same Feeling<br><span class="cnt">8. 礼貌说法</span></h2>
+  <audio id="a8" controls preload="metadata" data-file="section-8.mp3"></audio>
+  <div class="btns"><button class="loop" onclick="toggleLoop(8, this)">🔁 Repeat · 循环播放: OFF</button></div>
+  <div class="speedrow"><label>🐢 Speed · 语速 <span id="s8v">1.00×</span></label><input type="range" min="0.5" max="1.5" step="0.05" value="1" oninput="sliderSpeed(8, this)"></div>
+  <div class="counter" id="c8">🔁 Repeated: 0 times · 已重复：0 次</div>
+  <ol>
+<li id="row8-1"><button class="pbtn" onclick="playPhrase(8,1)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr8-1" onclick="togglePhraseLoop(8,1)">🔁 One · 单句</button> <span class="ph">Please be quiet for a moment.</span><span class="cn">请安静一会儿。</span><span class="pcount" id="pc8-1"></span><div class="exline"><span class="exen">Rude idea: Shut up!</span><span class="excn">——礼貌说法，可以安全使用。</span></div></li>
+<li id="row8-2"><button class="pbtn" onclick="playPhrase(8,2)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr8-2" onclick="togglePhraseLoop(8,2)">🔁 One · 单句</button> <span class="ph">Please leave me alone.</span><span class="cn">请不要打扰我。</span><span class="pcount" id="pc8-2"></span><div class="exline"><span class="exen">Rude idea: Get lost!</span><span class="excn">——礼貌说法，可以安全使用。</span></div></li>
+<li id="row8-3"><button class="pbtn" onclick="playPhrase(8,3)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr8-3" onclick="togglePhraseLoop(8,3)">🔁 One · 单句</button> <span class="ph">I don’t understand. Can you explain?</span><span class="cn">我不明白。你能解释吗？</span><span class="pcount" id="pc8-3"></span><div class="exline"><span class="exen">Rude idea: Are you crazy?</span><span class="excn">——礼貌说法，可以安全使用。</span></div></li>
+<li id="row8-4"><button class="pbtn" onclick="playPhrase(8,4)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr8-4" onclick="togglePhraseLoop(8,4)">🔁 One · 单句</button> <span class="ph">I don’t think that is true.</span><span class="cn">我认为那不是真的。</span><span class="pcount" id="pc8-4"></span><div class="exline"><span class="exen">Rude idea: That’s bullshit.</span><span class="excn">——礼貌说法，可以安全使用。</span></div></li>
+<li id="row8-5"><button class="pbtn" onclick="playPhrase(8,5)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr8-5" onclick="togglePhraseLoop(8,5)">🔁 One · 单句</button> <span class="ph">Oh no. That is disappointing.</span><span class="cn">哦不。真令人失望。</span><span class="pcount" id="pc8-5"></span><div class="exline"><span class="exen">Rude idea: Damn it!</span><span class="excn">——礼貌说法，可以安全使用。</span></div></li>
+<li id="row8-6"><button class="pbtn" onclick="playPhrase(8,6)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr8-6" onclick="togglePhraseLoop(8,6)">🔁 One · 单句</button> <span class="ph">I’m upset.</span><span class="cn">我很不高兴。</span><span class="pcount" id="pc8-6"></span><div class="exline"><span class="exen">Rude idea: I’m pissed off.</span><span class="excn">——礼貌说法，可以安全使用。</span></div></li>
+<li id="row8-7"><button class="pbtn" onclick="playPhrase(8,7)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr8-7" onclick="togglePhraseLoop(8,7)">🔁 One · 单句</button> <span class="ph">I’d rather not talk about that.</span><span class="cn">我不想谈这个。</span><span class="pcount" id="pc8-7"></span><div class="exline"><span class="exen">Rude idea: None of your business.</span><span class="excn">——礼貌说法，可以安全使用。</span></div></li>
+<li id="row8-8"><button class="pbtn" onclick="playPhrase(8,8)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr8-8" onclick="togglePhraseLoop(8,8)">🔁 One · 单句</button> <span class="ph">There was a mistake. Let’s fix it.</span><span class="cn">出了一个错误。我们来解决。</span><span class="pcount" id="pc8-8"></span><div class="exline"><span class="exen">Rude idea: You screwed up.</span><span class="excn">——礼貌说法，可以安全使用。</span></div></li>
+  </ol>
+</section>
+
+<section class="card">
+  <h2>Section 9 · Quick Test<br><span class="cnt">9. 小测验</span></h2>
+  <audio id="a9" controls preload="metadata" data-file="section-9.mp3"></audio>
+  <div class="btns"><button class="loop" onclick="toggleLoop(9, this)">🔁 Repeat · 循环播放: OFF</button></div>
+  <div class="speedrow"><label>🐢 Speed · 语速 <span id="s9v">1.00×</span></label><input type="range" min="0.5" max="1.5" step="0.05" value="1" oninput="sliderSpeed(9, this)"></div>
+  <div class="counter" id="c9">🔁 Repeated: 0 times · 已重复：0 次</div>
+  <ol>
+<li id="row9-1"><button class="pbtn" onclick="playPhrase(9,1)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr9-1" onclick="togglePhraseLoop(9,1)">🔁 One · 单句</button> <span class="ph">That sucks.</span><span class="cn">选择意思：那太糟了。</span><span class="pcount" id="pc9-1"></span><div class="exline"><span class="exen">A. That is wonderful. B. That is bad.</span><span class="excn">——答案 B：那太糟了。</span></div></li>
+<li id="row9-2"><button class="pbtn" onclick="playPhrase(9,2)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr9-2" onclick="togglePhraseLoop(9,2)">🔁 One · 单句</button> <span class="ph">I’m pissed off.</span><span class="cn">选择意思：我很生气。</span><span class="pcount" id="pc9-2"></span><div class="exline"><span class="exen">A. I am angry. B. I am hungry.</span><span class="excn">——答案 A：我很生气。</span></div></li>
+<li id="row9-3"><button class="pbtn" onclick="playPhrase(9,3)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr9-3" onclick="togglePhraseLoop(9,3)">🔁 One · 单句</button> <span class="ph">WTF?</span><span class="cn">选择意思：搞什么？</span><span class="pcount" id="pc9-3"></span><div class="exline"><span class="exen">A. Thank you. B. What is happening?</span><span class="excn">——答案 B：发生了什么？</span></div></li>
+<li id="row9-4"><button class="pbtn" onclick="playPhrase(9,4)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr9-4" onclick="togglePhraseLoop(9,4)">🔁 One · 单句</button> <span class="ph">You’re a nobody.</span><span class="cn">选择意思：你不重要。</span><span class="pcount" id="pc9-4"></span><div class="exline"><span class="exen">A. You are famous. B. You are not important.</span><span class="excn">——答案 B：你不重要。</span></div></li>
+<li id="row9-5"><button class="pbtn" onclick="playPhrase(9,5)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr9-5" onclick="togglePhraseLoop(9,5)">🔁 One · 单句</button> <span class="ph">Shut up!</span><span class="cn">选择意思：闭嘴！</span><span class="pcount" id="pc9-5"></span><div class="exline"><span class="exen">A. Please speak. B. Stop talking, rudely.</span><span class="excn">——答案 B：粗鲁地说停止说话。</span></div></li>
+<li id="row9-6"><button class="pbtn" onclick="playPhrase(9,6)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr9-6" onclick="togglePhraseLoop(9,6)">🔁 One · 单句</button> <span class="ph">That’s bullshit.</span><span class="cn">选择意思：那是胡扯。</span><span class="pcount" id="pc9-6"></span><div class="exline"><span class="exen">A. That is not true. B. That is a good idea.</span><span class="excn">——答案 A：那不是真的。</span></div></li>
+  </ol>
+</section>
+
+<section class="card">
+  <h2>Section 10 · Remember Three Things<br><span class="cnt">10. 记住三件事</span></h2>
+  <audio id="a10" controls preload="metadata" data-file="section-10.mp3"></audio>
+  <div class="btns"><button class="loop" onclick="toggleLoop(10, this)">🔁 Repeat · 循环播放: OFF</button></div>
+  <div class="speedrow"><label>🐢 Speed · 语速 <span id="s10v">1.00×</span></label><input type="range" min="0.5" max="1.5" step="0.05" value="1" oninput="sliderSpeed(10, this)"></div>
+  <div class="counter" id="c10">🔁 Repeated: 0 times · 已重复：0 次</div>
+  <ol>
+<li id="row10-1"><button class="pbtn" onclick="playPhrase(10,1)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr10-1" onclick="togglePhraseLoop(10,1)">🔁 One · 单句</button> <span class="ph">Understand the feeling first.</span><span class="cn">先理解情绪。</span><span class="pcount" id="pc10-1"></span><div class="exline"><span class="exen">Most swear words show anger, surprise, contempt, or emphasis.</span><span class="excn">——大多数粗话表示生气、惊讶、轻蔑或强调。</span></div></li>
+<li id="row10-2"><button class="pbtn" onclick="playPhrase(10,2)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr10-2" onclick="togglePhraseLoop(10,2)">🔁 One · 单句</button> <span class="ph">Do not copy strangers.</span><span class="cn">不要学陌生人。</span><span class="pcount" id="pc10-2"></span><div class="exline"><span class="exen">A word can be a joke between friends and an insult from a stranger.</span><span class="excn">——一个词在朋友之间是玩笑，从陌生人口中就是侮辱。</span></div></li>
+<li id="row10-3"><button class="pbtn" onclick="playPhrase(10,3)" title="Play this sentence only">▶</button> <button class="pbtn rpt" id="pr10-3" onclick="togglePhraseLoop(10,3)">🔁 One · 单句</button> <span class="ph">Use safe English.</span><span class="cn">使用安全的英语。</span><span class="pcount" id="pc10-3"></span><div class="exline"><span class="exen">Calm words protect you and your accounts.</span><span class="excn">——平静的话保护你和你的账号。</span></div></li>
+  </ol>
+</section>
+
+<footer>Understand, Don’t Use · 只看懂，不使用 · You understand them. You do not need to use them.</footer>
+<script>
+var loops = {};
+var counts = {};
+function toggleLoop(i, btn) {
+  var a = document.getElementById('a' + i);
+  loops[i] = !loops[i];
+  btn.classList.toggle('on', loops[i]);
+  btn.textContent = loops[i] ? '🔁 Repeat · 循环播放: ON' : '🔁 Repeat · 循环播放: OFF';
+  if (loops[i] && a.paused) { pa.pause(); a.play(); }
+}
+document.querySelectorAll('audio').forEach(function(a) {
+  a.addEventListener('ended', function() {
+    var i = a.id.slice(1);
+    if (loops[i]) {
+      counts[i] = (counts[i] || 0) + 1;
+      var n = counts[i];
+      document.getElementById('c' + i).textContent = '🔁 Repeated: ' + n + (n == 1 ? ' time' : ' times') + ' · 已重复：' + n + ' 次';
+      a.currentTime = 0;
+      a.play();
+    }
+  });
+  a.addEventListener('play', function() { pa.pause(); });
+});
+function sliderSpeed(i, el) {
+  var a = document.getElementById('a' + i);
+  var s = parseFloat(el.value);
+  a.playbackRate = s;
+  speeds[i] = s;
+  document.getElementById('s' + i + 'v').textContent = s.toFixed(2) + '×';
+  if (pa.dataset.sec == i && !pa.paused) pa.playbackRate = s;
+}
+/* ---- one-sentence focus (single-sentence repeat) ---- */
+var pa = new Audio();
+pa.preload = 'auto';
+var speeds = {};
+var focusKey = null;
+var focusCount = {};
+function phraseSrc(i, j) { return 's' + i + '-p' + j + '.mp3'; }
+function markFocus(k) {
+  document.querySelectorAll('li.focus').forEach(function(li) { li.classList.remove('focus'); });
+  document.querySelectorAll('button.rpt.on').forEach(function(b) { b.classList.remove('on'); b.textContent = '🔁 One · 单句'; });
+  if (k) {
+    var row = document.getElementById('row' + k);
+    if (row) row.classList.add('focus');
+    if (focusKey == k) {
+      var btn = document.getElementById('pr' + k);
+      if (btn) { btn.classList.add('on'); btn.textContent = '🔁 One · 单句: ON'; }
+    }
+  }
+}
+function playPhrase(i, j) {
+  document.querySelectorAll('audio').forEach(function(a) { a.pause(); });
+  var k = i + '-' + j;
+  if (pa.dataset.k != k) { pa.src = phraseSrc(i, j); pa.dataset.k = k; pa.dataset.sec = i; }
+  pa.playbackRate = speeds[i] || 1;
+  pa.currentTime = 0;
+  pa.play();
+  markFocus(k);
+}
+function togglePhraseLoop(i, j) {
+  var k = i + '-' + j;
+  if (focusKey == k) {
+    focusKey = null;
+    pa.pause();
+    markFocus(null);
+  } else {
+    focusKey = k;
+    playPhrase(i, j);
+  }
+}
+pa.addEventListener('ended', function() {
+  var k = pa.dataset.k;
+  if (focusKey && focusKey == k) {
+    focusCount[k] = (focusCount[k] || 0) + 1;
+    var n = focusCount[k];
+    var el = document.getElementById('pc' + k);
+    if (el) el.textContent = '🔁 ×' + n + ' · 已重复 ' + n + ' 次';
+    pa.currentTime = 0;
+    pa.play();
+  }
+});
+
+/* GitHub connector cannot push binary MP3; .mp3 files here hold base64 text, decoded to real audio in browser. */
+var blobCache={};
+function audioUrl(file){
+  if(blobCache[file]) return Promise.resolve(blobCache[file]);
+  return fetch(file).then(function(r){return r.text();}).then(function(t){
+    var bin=atob(t.replace(/\s/g,'')); var bytes=new Uint8Array(bin.length);
+    for(var i=0;i<bin.length;i++) bytes[i]=bin.charCodeAt(i);
+    var url=URL.createObjectURL(new Blob([bytes],{type:'audio/mpeg'}));
+    blobCache[file]=url; return url;
+  });
+}
+document.querySelectorAll('audio[data-file]').forEach(function(a){audioUrl(a.dataset.file).then(function(u){a.src=u;});});
+playPhrase=function(i,j){
+  document.querySelectorAll('audio').forEach(function(a){a.pause();});
+  var k=i+'-'+j;
+  audioUrl(phraseSrc(i,j)).then(function(u){
+    if(pa.dataset.k!=k){pa.src=u;pa.dataset.k=k;pa.dataset.sec=i;}
+    pa.playbackRate=speeds[i]||1; pa.currentTime=0; pa.play(); markFocus(k);
+  });
+};
+</script>
+</body></html>
